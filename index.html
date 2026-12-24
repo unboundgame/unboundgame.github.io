@@ -86,6 +86,12 @@ nav a:hover{color:var(--sunset)}
 .scale-new{position:absolute;top:14px;left:16px;line-height:1.25}
 .scale-old{position:absolute;right:0;bottom:0;width:25.82%;height:25.82%;background:var(--ink);display:grid;place-items:center;text-align:center;font-size:.9rem;line-height:1.15}
 
+.about{padding:72px 0;border-bottom:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:20px 64px}
+.about p{font-size:1.25rem;margin:0 0 16px;max-width:32em}
+.about .signed{font-weight:700;color:var(--sunset)}
+.about .about-note{font-size:.92rem;color:var(--muted);margin:0}
+
 .support{padding:72px 0}
 .support .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px 64px;align-items:start}
 .support-copy p{font-size:1.08rem;margin:16px 0 0}
@@ -131,9 +137,10 @@ footer .logo{width:110px}
  .shot-full img{aspect-ratio:4/3}
  .download{padding:44px 0}
  .next{padding:48px 0}
- .next .wrap,.support .wrap{grid-template-columns:minmax(0,1fr)}
+ .next .wrap,.about .wrap,.support .wrap{grid-template-columns:minmax(0,1fr)}
  .scale{max-width:300px}
- .support{padding:48px 0}
+ .about,.support{padding:48px 0}
+ .about p{font-size:1.12rem}
  .pix-panel{padding:20px 16px}
 }
 @media(max-width:360px){.pix-options{grid-template-columns:1fr 1fr}}
@@ -169,13 +176,18 @@ footer .logo{width:110px}
 </div></section>
 
 <section id="download" class="download" aria-labelledby="download-title"><div class="wrap">
-<div><h2 id="download-title" data-i18n="downloadGame">Baixar o jogo</h2><p data-i18n="downloadPending">As versões disponíveis ficam em uma pasta do Google Drive. O jogo é só para Android.</p></div>
+<div><h2 id="download-title" data-i18n="downloadGame">Baixar o jogo</h2><p data-i18n="downloadPending">A versão atual é a Alpha 3.3. Os arquivos ficam em uma pasta do Google Drive. O jogo é só para Android.</p></div>
 <a class="button" href="https://drive.google.com/drive/folders/1aztPoR859t8DM_UzrcrXo3lfRk_m9LDm" target="_blank" rel="noopener noreferrer" data-i18n="downloadDrive">Baixar no Google Drive</a>
 </div></section>
 
 <section id="tour" class="next" aria-labelledby="tour-title"><div class="wrap">
 <div><h2 id="tour-title" data-i18n="upcoming">Alpha 4.0: uma ilha 15 vezes maior</h2><p data-i18n="a40MapSize">A ilha nova tem cerca de 42 km² de terra. A da Alpha 3.3 cabe nela umas 15 vezes. Ainda está em desenvolvimento.</p><a class="text-link" href="https://www.tiktok.com/@unbound.game" data-i18n="devlogs">Ver os devlogs no TikTok</a></div>
 <div class="scale" role="img" aria-label="Comparação de área em escala: a ilha da Alpha 4.0 é 15 vezes maior que a da Alpha 3.3" data-i18n-aria="scaleLabel"><span class="scale-new"><span data-i18n="navTour">Alpha 4.0</span><br>≈ 42 km²</span><span class="scale-old" data-i18n="alpha33">Alpha 3.3</span></div>
+</div></section>
+
+<section class="about" aria-labelledby="about-title"><div class="wrap">
+<h2 id="about-title" data-i18n="aboutTitle">Por que eu faço o UNBOUND</h2>
+<div><p data-i18n="about1">Eu queria um GTA de celular que fosse grátis e que qualquer pessoa pudesse jogar. E queria colocar nele um pouco de Forza e um pouco de War Thunder.</p><p data-i18n="about2">Jogos assim costumam ser caros ou pesados demais. Então estou tentando juntar tudo em um jogo só, que rode no celular.</p><p class="signed">n4sjx</p><p class="about-note" data-i18n="aboutNote">O UNBOUND é independente e não tem ligação com esses jogos.</p></div>
 </div></section>
 
 <section id="apoie" class="support" aria-labelledby="support-title"><div class="wrap">
@@ -199,7 +211,7 @@ const languageRows={
 "supportProject":["Apoie o projeto","Support the project","Apoya el proyecto","프로젝트 후원"],
 "airportTitle":["Aeroporto Sol","Sol Airport","Aeropuerto Sol","Sol 공항"],
 "airportAlt":["Aeronaves no Aeroporto Sol ao pôr do sol","Aircraft at Sol Airport at sunset","Aeronaves en el Aeropuerto Sol al atardecer","해 질 무렵 Sol 공항의 항공기"],
-"downloadPending":["As versões disponíveis ficam em uma pasta do Google Drive. O jogo é só para Android.","Available builds are kept in a Google Drive folder. The game is Android only.","Las versiones disponibles están en una carpeta de Google Drive. El juego es solo para Android.","이용 가능한 버전은 Google Drive 폴더에 있습니다. Android 전용 게임입니다."],
+"downloadPending":["A versão atual é a Alpha 3.3. Os arquivos ficam em uma pasta do Google Drive. O jogo é só para Android.","The current version is Alpha 3.3. The files are in a Google Drive folder. The game is Android only.","La versión actual es la Alpha 3.3. Los archivos están en una carpeta de Google Drive. El juego es solo para Android.","현재 버전은 알파 3.3입니다. 파일은 Google Drive 폴더에 있습니다. Android 전용 게임입니다."],
 "devlogs":["Ver os devlogs no TikTok","Watch the devlogs on TikTok","Ver los devlogs en TikTok","TikTok에서 개발 일지 보기"],
 "supportTitle":["Ajude a fazer o UNBOUND","Help make UNBOUND","Ayuda a hacer UNBOUND","UNBOUND 제작을 도와주세요"],
 "supportIntro":["O UNBOUND é grátis e não vende vantagens. Se você curte o jogo, um Pix de qualquer valor ajuda no desenvolvimento.","UNBOUND is free and doesn't sell advantages. If you enjoy the game, a Pix of any amount helps with development.","UNBOUND es gratis y no vende ventajas. Si te gusta el juego, un Pix de cualquier importe ayuda al desarrollo.","UNBOUND는 무료이며 유료 혜택을 팔지 않습니다. 게임이 마음에 드신다면 금액에 상관없이 Pix 후원이 개발에 도움이 됩니다."],
@@ -236,6 +248,10 @@ const languageRows={
 "shotsNote":["Capturas da Alpha 3.2","Screenshots from Alpha 3.2","Capturas de la Alpha 3.2","알파 3.2 게임 화면"],
 "scaleLabel":["Comparação de área em escala: a ilha da Alpha 4.0 é 15 vezes maior que a da Alpha 3.3","Area comparison to scale: the Alpha 4.0 island is 15 times larger than the Alpha 3.3 island","Comparación de área a escala: la isla de la Alpha 4.0 es 15 veces más grande que la de la Alpha 3.3","실제 비율 면적 비교: 알파 4.0의 섬은 알파 3.3의 섬보다 15배 넓습니다"],
 "alpha33":["Alpha 3.3","Alpha 3.3","Alpha 3.3","알파 3.3"],
+"aboutTitle":["Por que eu faço o UNBOUND","Why I'm making UNBOUND","Por qué hago UNBOUND","UNBOUND를 만드는 이유"],
+"about1":["Eu queria um GTA de celular que fosse grátis e que qualquer pessoa pudesse jogar. E queria colocar nele um pouco de Forza e um pouco de War Thunder.","I wanted a GTA for phones that was free and that anyone could play. And I wanted to put a bit of Forza and a bit of War Thunder in it.","Quería un GTA para celular que fuera gratis y que cualquiera pudiera jugar. Y quería ponerle un poco de Forza y un poco de War Thunder.","누구나 무료로 즐길 수 있는 모바일용 GTA 같은 게임을 원했습니다. 거기에 Forza와 War Thunder의 재미도 조금씩 넣고 싶었습니다."],
+"about2":["Jogos assim costumam ser caros ou pesados demais. Então estou tentando juntar tudo em um jogo só, que rode no celular.","Games like that tend to be expensive or too demanding. So I'm trying to bring it all together in one game that runs on a phone.","Los juegos así suelen ser caros o demasiado pesados. Por eso intento juntarlo todo en un solo juego que funcione en el celular.","그런 게임은 대개 비싸거나 높은 사양이 필요합니다. 그래서 이 모든 것을 휴대폰에서 돌아가는 게임 하나에 담아 보려고 합니다."],
+"aboutNote":["O UNBOUND é independente e não tem ligação com esses jogos.","UNBOUND is independent and not affiliated with those games.","UNBOUND es independiente y no está afiliado a esos juegos.","UNBOUND는 독립 게임이며 위 게임들과 관련이 없습니다."],
 "abroad":["Fora do Brasil: ainda não dá para contribuir. O PayPal deve chegar em breve.","Outside Brazil: there's no way to contribute yet. PayPal is coming soon.","Fuera de Brasil: todavía no es posible contribuir. PayPal llegará pronto.","브라질 외 지역에서는 아직 후원할 수 없습니다. PayPal은 곧 지원될 예정입니다."]
 };
 const languageOrder=['pt-BR','en','es','ko-KR'];
