@@ -3,286 +3,258 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101116">
-<meta name="description" content="UNBOUND — jogo independente de mundo aberto para Android. Gratuito e offline.">
+<meta name="theme-color" content="#0b0f1b">
+<meta name="description" content="UNBOUND é um jogo de mundo aberto para Android. Dirija, voe e explore a ilha. Grátis e sem internet.">
 <title data-i18n="pageTitle">UNBOUND — n4sjx Studios</title>
+<link rel="canonical" href="https://unboundgame.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UNBOUND">
+<meta property="og:url" content="https://unboundgame.github.io/">
+<meta property="og:title" content="UNBOUND">
+<meta property="og:description" content="UNBOUND é um jogo de mundo aberto para Android. Dirija, voe e explore a ilha. Grátis e sem internet.">
+<meta property="og:image" content="https://unboundgame.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/webp" href="unbound-logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@500;600;700;800&amp;family=Noto+Sans+KR:wght@400;500;600;700;800&amp;display=swap">
 <style>
-:root{color-scheme:dark;--bg:#101116;--panel:#18191f;--red:#ff303d;--text:#f5f5f7;--muted:#b6b7c1;--line:#30313a}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--red);outline-offset:5px}.wrap{width:min(100% - 48px,1000px);margin:auto}.top{position:sticky;top:0;z-index:2;background:#101116f5;border-bottom:1px solid var(--line)}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}.wordmark{font-size:1.3rem;font-weight:900;font-style:italic;letter-spacing:-.05em}.wordmark span,.studio b{color:var(--red)}nav{display:flex;gap:25px;align-items:center;font-size:.88rem;font-weight:600}nav a{color:var(--muted)}nav a:hover{color:white}nav .support{color:#ff8991}.hero{min-height:65svh;display:flex;flex-direction:column;justify-content:center;padding:72px 0 65px}.studio,.eyebrow{letter-spacing:.2em;font-size:.75rem;font-weight:750;color:var(--muted)}h1{font-size:clamp(3.2rem,13vw,7rem);letter-spacing:-.065em;line-height:1;margin:30px 0 20px;font-style:italic}h1:after{content:"";display:block;background:var(--red);width:76px;height:5px;margin-top:20px}p{color:var(--muted);max-width:600px;margin:14px 0 20px}.status{align-self:flex-start;border:1px solid #533038;background:#25171d;color:#ff9ba4;padding:7px 12px;border-radius:4px;font-size:.73rem;font-weight:700;letter-spacing:.08em}.hero p{font-size:1.1rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 22px;border-radius:5px;font-weight:750;background:var(--red);color:#101116}.button.secondary{background:transparent;border:1px solid #474853;color:var(--text)}.section{border-top:1px solid var(--line);padding:62px 0;min-height:310px}.section h2{font-size:clamp(1.8rem,5vw,2.7rem);line-height:1.15;margin:9px 0 18px;letter-spacing:-.04em}.section .eyebrow{color:#ff8991}.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:26px;margin-top:24px}.panel h3{margin:0;font-size:1.15rem}.panel p{margin-bottom:10px}.muted-label{display:inline-block;padding:9px 14px;border:1px solid var(--line);border-radius:4px;color:var(--muted);font-size:.85rem;font-weight:650;margin-top:8px}.social{border-bottom:1px solid #888;text-underline-offset:5px}footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:.8rem}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}@media(max-width:520px){.wrap{width:calc(100% - 36px)}.top .wrap{gap:14px;min-height:64px}.wordmark{font-size:1.12rem}nav{gap:12px;font-size:.79rem}.hero{min-height:60svh;padding:55px 0}.section{padding:45px 0}.panel{padding:20px}.actions .button{flex:1}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.pix-panel{max-width:620px;margin-left:auto;margin-right:auto;text-align:center}.pix-panel p{margin-left:auto;margin-right:auto}.pix-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:22px 0}.pix-options button,.pix-copy{font:inherit;font-weight:750;cursor:pointer;min-height:48px;border-radius:6px}.pix-options button{color:var(--text);background:#111218;border:1px solid #454650;padding:10px 4px;font-size:.9rem}.pix-options button[aria-pressed="true"]{border-color:var(--red);background:#402027;color:#fff}.pix-options button:hover{border-color:var(--red)}.pix-options button:focus-visible,.pix-copy:focus-visible,.pix-code:focus-visible{outline:2px solid var(--red);outline-offset:3px}.pix-qr{display:block;width:min(100%,285px);height:auto;margin:14px auto;background:white;border-radius:6px;shape-rendering:crispEdges}.pix-copy{width:100%;max-width:340px;color:#101116;background:var(--red);border:0;padding:12px 18px;margin:12px auto 0}.pix-code{display:block;width:100%;max-width:340px;margin:8px auto;padding:9px 10px;background:#101116;border:1px solid #454650;border-radius:5px;color:var(--muted);font:12px ui-monospace,monospace;resize:vertical}.pix-note{font-size:.84rem;color:var(--muted);margin:12px auto}.pix-feedback{min-height:1.5em;font-size:.85rem;color:#f5f5f7;margin:6px auto!important}.pix-selected{font-size:1.2rem;font-weight:800;margin-top:10px}@media(max-width:360px){.pix-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
-
-:root{--bg:#0a0b0e;--panel:#121419;--line:#292c33;--muted:#a5a7b0;--red:#ff303d;--text:#f7f8fa}
-body{background:var(--bg);overflow-x:hidden}main.wrap{width:min(100% - 64px,1120px)}
-.top{background:rgba(10,11,14,.91);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.top .wrap{width:min(100% - 64px,1120px);min-height:76px}.wordmark{font-size:1.45rem;letter-spacing:-.05em}.top nav{gap:30px}.top nav .support{border:1px solid #6a3038;padding:7px 15px;border-radius:5px}
-.hero{position:relative;isolation:isolate;min-height:calc(100svh - 76px);padding:64px 0 92px;align-items:center;text-align:center;justify-content:center;overflow:visible}
-.hero-backdrop{position:absolute;z-index:-2;inset:0 calc((100% - 100vw)/2);overflow:hidden;background:radial-gradient(ellipse at 65% 25%,#3b1b23 0%,#16151e 36%,#0a0b0e 78%)}
-.hero-backdrop .frame{position:absolute;inset:0;opacity:0;background-position:center 47%;background-size:cover;animation:world-fade 32s linear infinite}
-.hero-backdrop .frame:nth-child(1){background-image:url('unbound-bridge.webp');animation-delay:-1s}
-.hero-backdrop .frame:nth-child(2){background-image:url('unbound-city.webp');animation-delay:7s}
-.hero-backdrop .frame:nth-child(3){background-image:url('unbound-airport.webp');animation-delay:15s}
-.hero-backdrop .frame:nth-child(4){background-image:url('unbound-night.webp');animation-delay:23s}
-.hero-backdrop:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,14,.49),rgba(10,11,14,.50) 42%,rgba(10,11,14,.90) 83%,#0a0b0e),radial-gradient(ellipse at 50% 45%,transparent 0%,rgba(10,11,14,.45) 100%)}
-@keyframes world-fade{0%{opacity:0}5%,25%{opacity:.86}30%,100%{opacity:0}}
-.hero .studio{color:#e0e1e6;font-size:.72rem;letter-spacing:.32em}
-.hero-brand{position:relative;width:min(100%,790px);margin:18px auto 22px}
-.hero h1{margin:25px 0;font-size:clamp(3rem,12vw,7rem);letter-spacing:-.065em;line-height:1.03;text-shadow:0 5px 28px #000}
-.hero h1:after{display:none}.hero-brand .logo{display:block;width:100%;height:auto;mix-blend-mode:screen;filter:drop-shadow(0 9px 16px #0008)}.hero-brand .logo[hidden]{display:none}.hero-brand.logo-ready h1{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden;white-space:nowrap}
-.hero .status{align-self:center;background:#170f15d9;color:#ffb1b7;border-color:#7d333b;letter-spacing:.13em;padding:8px 13px;border-radius:3px}
-.hero .tagline{color:#f0f0f3;font-weight:700;font-size:clamp(1.32rem,3.2vw,2.1rem);line-height:1.25;margin:21px auto 8px;letter-spacing:-.025em;max-width:680px}
-.hero .intro-copy{font-size:1rem;color:#d4d4dc;margin:8px auto 21px;max-width:530px}
-.hero .actions{justify-content:center;gap:14px}.button{min-height:51px;padding:13px 25px;color:#fff;background:#d91e2d;box-shadow:0 8px 28px #d91e2d20;transition:background .2s,transform .2s}.button:hover{background:#fa3543;transform:translateY(-2px)}.button.secondary{background:#101116aa;border-color:#5a5b63;box-shadow:none}.button.secondary:hover{background:#24242d}
-.hero-meta{display:flex;align-items:center;justify-content:center;gap:12px 22px;flex-wrap:wrap;margin-top:30px;color:#c7c8cf;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;font-weight:650}.hero-meta span+span:before{content:"·";color:var(--red);margin-right:18px}
-.section{padding:85px 0;min-height:0}.section .eyebrow{color:#ff7b85;letter-spacing:.22em}.section h2{font-size:clamp(2rem,5vw,3.35rem);letter-spacing:-.055em;margin:12px 0 15px}.section>p{font-size:1.02rem;max-width:640px}.download-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px}.panel{background:linear-gradient(145deg,#191b22,#111319);border-color:#30333c;border-radius:10px;padding:28px;margin-top:22px}.download-grid .panel{margin-top:0}.download-grid .panel h3{font-size:1.42rem;letter-spacing:-.025em}.panel .panel-kicker{display:block;font-size:.7rem;letter-spacing:.18em;color:#a8aab4;font-weight:700;margin-bottom:13px}.panel .muted-label{border-color:#444650;color:#cccdd5;background:#202229}.preview-gallery{margin:-6px 0 52px;position:relative}.preview-gallery[hidden]{display:none}.gallery-label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;color:#a5a7b0;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase}.gallery-label span:last-child{font-size:.68rem;letter-spacing:.04em}.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.gallery-grid figure{margin:0;position:relative;isolation:isolate;overflow:hidden;border:1px solid #292b32;border-radius:6px;background:#16171b;aspect-ratio:16/9}.gallery-grid figure[hidden]{display:none}.gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.gallery-grid figure:hover img{transform:scale(1.04)}.gallery-grid figcaption{position:absolute;bottom:0;left:0;right:0;padding:18px 12px 9px;font-size:.76rem;font-weight:700;background:linear-gradient(transparent,#050609d9);color:white}
-.support-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:55px;align-items:start}.support-grid .support-copy{padding-top:8px}.support-copy p{font-size:1rem}.support-copy .support-principle{margin-top:28px;padding:16px 0 16px 17px;border-left:3px solid var(--red);color:#dddfe5;font-size:.92rem;font-weight:600}.pix-panel{margin:0;width:100%;max-width:none;background:#121419;box-shadow:0 12px 50px #0003;padding:25px}.pix-panel h3{font-size:1.3rem}.pix-qr{border-radius:8px;width:min(100%,250px);margin:15px auto}.pix-copy{background:#dc2230;color:#fff}.pix-copy:hover{background:#f33341}.pix-note{font-size:.82rem}.pix-code{color:#c2c4cd}.pix-options{gap:8px}.pix-options button{font-size:.88rem}.pix-selected{font-size:1.27rem}
-footer .wrap{width:min(100% - 64px,1120px)}footer a:hover{color:white}
-@media(max-width:760px){main.wrap,.top .wrap,footer .wrap{width:calc(100% - 36px)}.top .wrap{min-height:64px;gap:12px}.wordmark{font-size:1.12rem}.top nav{gap:13px;font-size:.78rem}.top nav .support{padding:5px 9px}.hero{min-height:calc(84svh - 64px);padding:44px 0 65px}.hero-brand{margin:22px auto 17px}.hero .studio{font-size:.66rem}.hero .intro-copy{font-size:.93rem}.hero .tagline{margin-top:20px}.hero-meta{gap:7px 10px;font-size:.65rem}.hero-meta span+span:before{margin-right:9px}.hero .actions{width:min(100%,420px)}.hero .actions .button{flex:1;font-size:.88rem;padding:12px 10px}.section{padding:56px 0}.download-grid,.support-grid{grid-template-columns:1fr;gap:15px}.support-grid .support-copy{padding-top:0}.support-grid .pix-panel{margin-top:8px}.gallery-grid{grid-template-columns:1fr 1fr;gap:8px}.gallery-grid figure:last-child{display:none}.gallery-label{font-size:.65rem;letter-spacing:.08em}.preview-gallery{margin-bottom:34px}.panel{padding:20px}.pix-panel{padding:18px}}
-@media(max-width:350px){.top .wrap{width:calc(100% - 24px)}.top nav{gap:8px}.top nav .support{padding:4px 6px}.hero-meta{font-size:.59rem}}
-@media(prefers-reduced-motion:reduce){.hero-backdrop .frame{animation:none;opacity:0}.hero-backdrop .frame:first-child{opacity:.86}.button,.gallery-grid img{transition:none}}
-
-
-.brand-link{display:inline-flex;align-items:center;flex-shrink:0}.brand-link img{display:block;width:168px;height:auto;mix-blend-mode:screen}.top .brand-link img{max-height:58px;object-fit:contain}.footer-brand{display:flex;align-items:center;gap:15px}.footer-brand img{width:110px}.footer-brand span{font-size:.75rem}
-.gallery-grid figure>a{display:block;width:100%;height:100%;position:relative;cursor:zoom-in}.gallery-grid figure>a:focus-visible{outline:2px solid white;outline-offset:-4px}.gallery-expand{position:absolute;top:10px;right:10px;width:34px;height:34px;display:grid;place-items:center;background:#08090cd9;color:#fff;border:1px solid #ffffff40;border-radius:5px;transition:background .2s;z-index:1}.gallery-open:hover .gallery-expand{background:#d91e2d}.gallery-grid figure:last-child:not([hidden]){display:block}
-.gallery-dialog{padding:0;border:0;background:#090a0d;color:white;width:100%;max-width:none;height:100%;max-height:none;margin:0;overflow:hidden}.gallery-dialog:not([open]){display:none}.gallery-dialog::backdrop{background:#07080bf5}.viewer{display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:100%;height:100%;padding:20px 30px;gap:12px}.viewer-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.viewer-top img{width:125px;height:auto;display:block}.viewer-close,.viewer-arrow{color:white;background:#202128;border:1px solid #494a51;cursor:pointer;font:inherit;display:grid;place-items:center;border-radius:6px;min-width:44px;min-height:44px}.viewer-close{font-size:1.7rem;line-height:1}.viewer-arrow{font-size:2rem;line-height:1}.viewer-close:hover,.viewer-arrow:hover{background:#c52130}.viewer-close:focus-visible,.viewer-arrow:focus-visible{outline:2px solid #ff303d;outline-offset:3px}.viewer-stage{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;gap:16px;min-height:0}.viewer-stage img{display:block;width:100%;height:100%;max-height:100%;object-fit:contain;min-height:0;min-width:0}.viewer-caption{display:flex;align-items:center;justify-content:space-between;gap:16px;color:#c4c5cc;font-size:.86rem}.viewer-caption strong{color:white}.viewer-caption a{border-bottom:1px solid #747781}.viewer-count{color:#a9aab1;font-variant-numeric:tabular-nums}.viewer-caption div{display:flex;gap:16px;align-items:center}
-@media(max-width:760px){.top .brand-link img{width:110px;max-height:46px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.viewer{padding:12px;gap:8px}.viewer-stage{grid-template-columns:36px minmax(0,1fr) 36px;gap:5px}.viewer-arrow{min-width:36px;min-height:46px}.viewer-caption{font-size:.75rem;flex-wrap:wrap}.viewer-top img{width:100px}}
-@media(max-width:350px){.top .brand-link img{width:92px}.top nav{gap:8px}.footer-brand{gap:8px}}
-
-
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.top .wrap{gap:20px}.top nav{margin-left:auto;gap:23px}.language-switch{display:flex;align-items:center;gap:6px;color:#d8d8df;border:1px solid #3d4049;background:#17191e;border-radius:5px;padding:4px 8px;flex-shrink:0}.language-switch select{font:600 .78rem/1.2 system-ui,sans-serif;background:#17191e;color:#f4f4f6;border:0;min-height:32px;max-width:135px;cursor:pointer}.language-switch select:focus-visible{outline:2px solid var(--red);outline-offset:3px}.language-switch svg{flex-shrink:0}
-.tour-section .tour-hint{font-size:.85rem;color:#a8aab3;margin-top:-8px}.tour-section .preview-gallery{margin:28px 0 0}.tour-section .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.tour-section .gallery-grid figure{aspect-ratio:auto;background:#14161c;border:1px solid #30333c;border-radius:9px;display:flex;flex-direction:column}.tour-section .gallery-grid figure[hidden]{display:none}.tour-section .gallery-grid figure>a{height:auto;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid #30333c}.tour-section .gallery-grid figcaption{position:static;background:none;padding:19px 21px 22px;color:var(--text);font-size:1rem;font-weight:400}.tour-section .gallery-grid figcaption h3{font-size:1.22rem;margin:0 0 7px;letter-spacing:-.02em}.tour-section .gallery-grid figcaption p{font-size:.9rem;line-height:1.6;margin:0;color:var(--muted)}
-@media(max-width:760px){html{scroll-padding-top:126px}.top .wrap{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:7px 0 9px}.top .brand-link{grid-column:1;grid-row:1;justify-self:start}.language-switch{grid-column:2;grid-row:1;justify-self:end}.top nav{grid-row:2;grid-column:1/-1;justify-content:space-between;margin:5px 0 0;gap:8px;min-width:0;font-size:.78rem}.top nav a{white-space:nowrap}.top nav .support{padding:5px 10px}.hero{min-height:calc(84svh - 110px)}.tour-section .gallery-grid{grid-template-columns:1fr;gap:16px}.tour-section .gallery-grid figcaption{padding:16px 18px 18px}}
-@media(max-width:350px){.top nav{font-size:.71rem;gap:5px}.language-switch select{max-width:115px}}
-
-
-.payment-brand{display:flex;align-items:center;gap:16px}.payment-brand h3{font-size:1.35rem;margin:0;line-height:1.2}.payment-region{display:block;color:var(--muted);font-size:.68rem;font-weight:750;letter-spacing:.13em;margin:7px 0 12px}.paypal-preview{margin-top:32px;padding:23px;background:#121419;border:1px solid #30333c}.paypal-preview .paypal-mark{width:76px;height:76px;object-fit:contain;background:#f8f9fa;border-radius:7px}.paypal-preview .payment-region{margin:6px 0 0}.paypal-preview p{font-size:.9rem;margin:15px 0}.paypal-preview .muted-label{margin:0;color:#d1d3db;border-color:#484b54}.pix-mark{display:block;width:min(100%,154px);height:auto;margin:0 auto 9px;mix-blend-mode:screen}.pix-panel .payment-region{color:#79d1c7;margin:7px 0 13px}.pix-panel .currency-notice{font-size:.79rem;max-width:330px;color:#b8bac4;margin:9px auto 12px}.pix-options button{white-space:normal;line-height:1.25;overflow-wrap:anywhere}.tour-section .gallery-grid figure:not([hidden]){display:flex}.tour-section .gallery-grid figcaption{flex:1}
-@media(max-width:760px){.paypal-preview{margin-top:22px;padding:20px}}
-
-
-#tour{padding:52px 0 48px}
-#tour .preview-gallery{max-width:900px;margin:22px auto 0}
-#tour .tour-slides{display:block}
-#tour .tour-slides figure{margin:0;aspect-ratio:auto;border-radius:9px;overflow:hidden}
-#tour .tour-slides figure[hidden]{display:none!important}
-#tour .tour-slides figure:not([hidden]){display:block;animation:tour-appear .35s ease-out}
-#tour .tour-slides figure>a{aspect-ratio: 2.15/1;max-height:440px;display:block;touch-action:pan-y}
-#tour .tour-slides figure>a img{object-fit:contain;background:#0b0c10}
-#tour .tour-slides figure>a:hover img{transform:none}
-#tour .tour-slides figcaption{padding:16px 21px 19px;min-height:99px}
-#tour .tour-slides figcaption h3{font-size:1.25rem;margin-bottom:5px}
-#tour .tour-slides figcaption p{max-width:none}
-.tour-controls{display:flex;align-items:center;gap:12px;margin-top:13px}
-.tour-arrow,.tour-toggle{background:#17191f;border:1px solid #444650;color:#f5f5f7;border-radius:6px;min-height:44px;font:600 .82rem system-ui,sans-serif;cursor:pointer}
-.tour-arrow{font-size:2rem;line-height:1;width:48px;flex-shrink:0}
-.tour-toggle{padding:8px 13px;min-width:86px}
-.tour-arrow:hover,.tour-toggle:hover{border-color:#ff303d;background:#292029}
-.tour-arrow:focus-visible,.tour-toggle:focus-visible{outline:2px solid #ff303d;outline-offset:3px}
-.tour-arrow:disabled{opacity:.4;cursor:default}
-.tour-progress{flex:1;min-width:0;display:flex;align-items:center;gap:12px;font-size:.78rem;color:#b9bac3;font-variant-numeric:tabular-nums}
-.tour-progress span{white-space:nowrap}
-.tour-track{height:3px;background:#30313a;flex:1;border-radius:4px;overflow:hidden}
-#tour-progress-fill{background:#ff303d;height:100%;transition:width .25s ease}
-@keyframes tour-appear{from{opacity:.38}to{opacity:1}}
-@media(max-width:760px){#tour{padding:40px 0}#tour .tour-slides figure>a{aspect-ratio:16/9}#tour .tour-slides figcaption{min-height:112px;padding:14px 16px}#tour .tour-slides figcaption h3{font-size:1.1rem}#tour .tour-slides figcaption p{font-size:.87rem}.tour-controls{gap:7px}.tour-arrow{width:42px}.tour-toggle{min-width:70px;padding:8px}.tour-progress{gap:7px}}
-@media(prefers-reduced-motion:reduce){#tour .tour-slides figure:not([hidden]){animation:none}#tour-progress-fill{transition:none}}
-
-
-/* UNBOUND art direction — editorial game site */
-:root{
- --bg:#0b0c0e;--panel:#151619;--text:#f4f3f0;--muted:#b5b5b9;--line:#313236;
- --red:#f52b38;--type-body:"Barlow","Arial",sans-serif;--type-display:"Barlow Condensed","Arial Narrow","Impact",sans-serif;
-}
-:root:lang(ko){--type-body:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;--type-display:var(--type-body)}
-body{font-family:var(--type-body);font-size:17px;line-height:1.55;font-weight:400}
+:root{color-scheme:dark;--night:#121829;--night-2:#1b2338;--line:#354059;--text:#f6f1ea;--muted:#bcc1cf;--red:#d8202e;--sunset:#ff9b4b;--ink:#1d1420;--pix:#32bcad;--body:"Barlow",Arial,sans-serif;--display:"Barlow Condensed","Arial Narrow",sans-serif}
+:root:lang(ko){--body:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;--display:var(--body)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--night);color:var(--text);font:17px/1.55 var(--body)}
+:lang(ko) body{word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
 button,select,textarea{font-family:inherit}
-h1,h2,h3,.hero .tagline{font-family:var(--type-display);font-weight:700;letter-spacing:0}
-:lang(ko) h1,:lang(ko) h2,:lang(ko) h3,:lang(ko) .hero .tagline{letter-spacing:-.035em;word-break:keep-all}
-:lang(ko) p{word-break:keep-all;overflow-wrap:anywhere}
-.top{background:#0b0c0ef5;border-color:#2a2b2e;backdrop-filter:none}
-.top .wrap{min-height:72px;gap:26px}
-.top nav{gap:26px;font-size:.99rem;font-weight:600}
-.top nav a{padding:8px 0}
-.top nav .support{color:white;background:#c91b2a;border:0;border-radius:0;padding:8px 18px}
-.top nav .support:hover{background:#e82433;color:white}
-.language-switch{background:transparent;border:0;border-left:1px solid #424347;border-radius:0;padding:0 0 0 12px;gap:6px}
-.language-switch select{font:600 .88rem var(--type-body);background:#0b0c0e;min-height:36px}
-.hero{min-height:min(800px,83svh);padding:48px 0 70px}
-.hero .studio{font-size:.78rem;font-weight:600;letter-spacing:.13em}
-.hero-brand{width:min(100%,725px);margin:14px auto 18px}
-.hero .status{align-self:center;display:inline-flex;align-items:center;gap:9px;background:transparent;border:0;padding:6px 0;border-radius:0;color:#f7e2e2;font-weight:600;letter-spacing:.04em;font-size:.82rem}
-.hero .status:before{content:"";width:7px;height:7px;background:#ff3b45;transform:rotate(45deg);flex-shrink:0}
-.hero .tagline{font-size:clamp(2.5rem,5.5vw,4rem);line-height:.98;max-width:860px;margin:10px auto 13px;font-weight:700}
-.hero .intro-copy{font-size:1.1rem;line-height:1.45;max-width:540px;margin:7px auto 16px}
-.hero .actions{gap:10px;margin-top:10px}
-.button{font:700 1rem var(--type-body);letter-spacing:.01em;border-radius:0;box-shadow:none;min-height:52px;background:#d8202e;padding:13px 27px;transition:background .18s}
-.button:hover{transform:none;background:#f52b38}
-.button.secondary{border-color:#a1a1a7;background:#0b0c0eaa}
-.hero-meta{font-size:.79rem;font-weight:600;letter-spacing:.075em;gap:10px 16px;margin-top:24px}
-.hero-meta span+span:before{margin-right:16px}
-.section{padding:68px 0;border-top:1px solid #36373a}
-.section .eyebrow{font:600 .77rem var(--type-body);letter-spacing:.1em;color:#fa5c65}
-.section h2{font-size:clamp(2.8rem,5.2vw,4.5rem);line-height:.98;margin:9px 0 14px;font-weight:700;letter-spacing:0}
-.section>p{font-size:1.08rem;line-height:1.5;max-width:720px}
-#tour{padding:56px 0}
-#tour .preview-gallery{max-width:none;margin-top:20px}
-#tour .tour-slides figure{border:0;border-radius:0;background:transparent}
-#tour .tour-slides figure>a{border:0;aspect-ratio:2.17/1;max-height:485px}
-#tour .tour-slides figure>a img{background:#111214}
-#tour .tour-slides figcaption{display:grid;grid-template-columns:minmax(180px,.65fr) minmax(0,1.35fr);gap:24px;align-items:start;padding:16px 0 4px;min-height:92px;border-bottom:1px solid var(--line)}
-#tour .tour-slides figcaption h3{font:700 1.95rem/1.1 var(--type-display);letter-spacing:0;margin:0}
-#tour .tour-slides figcaption p{font:400 1.02rem/1.45 var(--type-body);margin:3px 0 12px}
-.gallery-expand{border-radius:0;background:#08090cd9;border-color:#ffffff60}
-.tour-controls{margin-top:9px;gap:12px}
-.tour-arrow,.tour-toggle,.viewer-arrow,.viewer-close{border-radius:0;background:transparent;border-color:#55565c}
-.tour-toggle{font:600 .9rem var(--type-body)}
-.tour-progress{font-size:.88rem}
-.tour-track{border-radius:0;height:2px}
-#download .download-grid{gap:42px;margin-top:29px}
-#download .download-grid .panel{background:none;border:0;border-top:2px solid #47484b;border-radius:0;padding:19px 0 5px}
-#download .download-grid .panel:first-child{border-top-color:var(--red)}
-#download .download-grid .panel h3{font:700 2.1rem/1.12 var(--type-display);letter-spacing:0}
-.panel .panel-kicker{font-size:.79rem;letter-spacing:.07em;margin-bottom:10px}
-.panel p{font-size:1rem}
-.muted-label{border-radius:0;font-weight:600;letter-spacing:0;background:transparent;padding:7px 12px}
-.download-grid .panel .muted-label{background:transparent;color:#d4d3d7}
-.social{border-bottom-color:#f52b38;color:#f1f0ee;font-weight:600}
-.support-grid{gap:65px}
-.support-copy p{font-size:1.05rem;line-height:1.55}
-.support-copy .support-principle{font-size:1rem;border-left-width:2px;padding:5px 0 5px 15px}
-.paypal-preview{background:none;border:0;border-top:1px solid #3b3c41;border-radius:0;padding:22px 0 0}
-.paypal-preview .paypal-mark{border-radius:0;width:64px;height:64px}
-.paypal-preview h3,.pix-panel h3{font:700 1.85rem/1.1 var(--type-display)}
-.pix-panel{border:0;border-top:3px solid #32bcad;border-radius:0;box-shadow:none;background:#151619;padding:25px}
-.pix-panel .payment-region,.payment-region{font-size:.78rem;letter-spacing:.075em}
-.pix-options button,.pix-copy,.pix-code{border-radius:0}
-.pix-options button{font-size:.95rem;font-weight:600}
-.pix-options button[aria-pressed=true]{background:#f52b38;color:white;border-color:#f52b38}
-.pix-copy{font-size:1.04rem;font-weight:700}
-.pix-panel .pix-note,.pix-panel .currency-notice{font-size:.9rem;line-height:1.45}
-.pix-qr{border-radius:0}
-.pix-selected{font:700 1.8rem var(--type-display)}
-.footer-brand span{font-size:.9rem}
-footer{font-size:.9rem}
+:focus-visible{outline:3px solid var(--sunset);outline-offset:3px}
+h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0}
+h2{font-size:clamp(2.3rem,5vw,3.6rem)}
+.wrap{width:min(100% - 48px,1120px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* The logo file has a black background; screen blending drops it. */
+.logo{mix-blend-mode:screen}
+
+.top{position:sticky;top:0;z-index:2;background:#0b0f1b}
+.top .wrap{display:flex;align-items:center;gap:26px;min-height:68px}
+.top .logo{width:132px}
+nav{display:flex;align-items:center;gap:26px;margin-left:auto;font-weight:600}
+nav a{padding:8px 0;text-decoration:none}
+nav a:hover{color:var(--sunset)}
+.language-switch select{font-size:.9rem;font-weight:600;color:var(--text);background:#0b0f1b;border:1px solid var(--line);min-height:38px;padding:5px 8px}
+
+.hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:min(740px,86svh);padding:60px 0 56px}
+.hero-photo{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d1220f0 0%,#0d1220c4 36%,#0d122000 72%),linear-gradient(0deg,#121829 0%,#12182900 24%)}
+.hero h1{margin:0 0 20px -14px;width:min(100%,470px)}
+.tagline{font:700 clamp(2.2rem,4.6vw,3.4rem)/1.02 var(--display);margin:0 0 12px;max-width:13em;text-wrap:balance}
+.intro{font-size:1.12rem;margin:0 0 26px;max-width:29em}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.button{display:inline-block;background:var(--red);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px}
+.button:hover{background:#b91824}
+.text-link{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px;text-decoration-color:var(--sunset)}
+.text-link:hover{color:var(--sunset)}
+
+.shots{padding:64px 0 76px}
+.shots-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 30px;margin-bottom:26px}
+.shots-head p{margin:0;color:var(--muted)}
+.shots-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:26px 18px}
+.shots figure{margin:0}
+.shots img{width:100%;object-fit:cover}
+.shots figcaption{margin-top:8px;font-weight:600}
+.shot-full{grid-column:1/-1}
+.shot-wide{grid-column:span 7}
+.shot-small{grid-column:span 5}
+.shot-wide img,.shot-small img{height:290px}
+
+.download{border-top:1px solid var(--line);padding:56px 0 64px}
+.download .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
+.download p{margin:10px 0 0;color:var(--muted);max-width:34em}
+
+.next{background:var(--sunset);color:var(--ink);padding:64px 0}
+.next .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,340px);justify-content:space-between;align-items:center;gap:36px 60px}
+.next p{font-size:1.2rem;max-width:27em;margin:16px 0 22px}
+.next .text-link{text-decoration-color:var(--ink)}
+.next .text-link:hover{color:#7c0d18}
+.next :focus-visible{outline-color:var(--ink)}
+/* Areas are to scale: 1/sqrt(15) = 25.82% of the side. */
+.scale{position:relative;width:100%;aspect-ratio:1;background:#2f6f6b;color:#fff;font-weight:700}
+.scale-new{position:absolute;top:14px;left:16px;line-height:1.25}
+.scale-old{position:absolute;right:0;bottom:0;width:25.82%;height:25.82%;background:var(--ink);display:grid;place-items:center;text-align:center;font-size:.9rem;line-height:1.15}
+
+.support{padding:72px 0}
+.support .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px 64px;align-items:start}
+.support-copy p{font-size:1.08rem;margin:16px 0 0}
+.support-copy .abroad{font-size:1rem;color:var(--muted)}
+
+.pix-panel{background:#0b0f1b;border-top:4px solid var(--pix);padding:26px;text-align:center}
+.pix-panel p{max-width:34em;margin:12px auto;color:var(--muted)}
+.pix-mark{width:154px;margin:0 auto 14px;mix-blend-mode:screen}
+.pix-panel h3{font-size:1.85rem}
+.pix-panel .pix-note{font-size:.92rem;line-height:1.45}
+.pix-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:20px 0}
+.pix-options button,.pix-copy{cursor:pointer;min-height:48px;font-size:1rem;font-weight:700}
+.pix-options button{color:var(--text);background:var(--night-2);border:1px solid var(--line);padding:8px 4px;overflow-wrap:anywhere}
+.pix-options button:hover{border-color:var(--pix)}
+.pix-options button[aria-pressed=true]{background:#17514b;border-color:var(--pix)}
+.pix-selected{font:700 1.8rem var(--display)}
+.pix-qr{display:block;width:min(100%,250px);height:auto;margin:14px auto;background:#fff;shape-rendering:crispEdges}
+.pix-copy{display:block;width:100%;max-width:340px;margin:16px auto 0;color:#fff;background:var(--red);border:0;padding:12px 18px}
+.pix-copy:hover{background:#b91824}
+.pix-code{display:block;width:100%;max-width:340px;margin:8px auto;padding:9px 10px;background:var(--night);border:1px solid var(--line);color:var(--muted);font:12px ui-monospace,monospace;resize:vertical}
+.pix-panel .pix-feedback{min-height:1.5em;margin:6px auto;color:var(--text);font-size:.92rem}
+
+footer{background:#0b0f1b;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+footer .logo{width:110px}
+
 @media(max-width:760px){
+ html{scroll-padding-top:112px}
  body{font-size:16px}
- .top .wrap{min-height:0;gap:2px 9px}
- .top nav{gap:8px;font-size:.9rem}
- .top nav .support{padding:7px 10px}
- .language-switch{border:0;padding-left:0}
- .language-switch select{font-size:.82rem}
- .hero{min-height:calc(75svh - 60px);padding:38px 0 50px}
- .hero-brand{margin:10px auto 12px}
- .hero .tagline{font-size:clamp(2.35rem,9vw,3.25rem)}
- .hero .intro-copy{font-size:1rem;line-height:1.4}
- .hero .status{font-size:.73rem;letter-spacing:.02em}
- .hero .actions .button{font-size:.9rem;min-height:48px}
- .hero-meta{font-size:.72rem;gap:7px 10px}
- .hero-meta span+span:before{margin-right:10px}
- .section{padding:44px 0}
- .section h2{font-size:clamp(2.6rem,10vw,3.7rem)}
- #tour{padding:42px 0}
- #tour .tour-slides figure>a{aspect-ratio:16/9}
- #tour .tour-slides figcaption{display:block;min-height:123px;padding:12px 0 5px}
- #tour .tour-slides figcaption h3{font-size:1.6rem}
- #tour .tour-slides figcaption p{font-size:.97rem}
- #download .download-grid{gap:25px}
- .support-grid{gap:20px}
+ .wrap{width:calc(100% - 36px)}
+ .top .wrap{flex-wrap:wrap;gap:0 12px;padding:6px 0}
+ .top .logo{width:108px}
+ .language-switch{margin-left:auto}
+ nav{order:3;width:100%;margin:0;justify-content:space-between;gap:10px;font-size:.95rem}
+ .hero{min-height:min(660px,82svh);padding:40px 0 36px}
+ .hero:after{background:linear-gradient(0deg,#121829 0%,#121829e0 48%,#12182966 78%,#12182910 100%)}
+ .hero h1{width:min(100%,300px);margin:0 0 14px -8px}
+ .intro{font-size:1.03rem}
+ .shots{padding:44px 0 52px}
+ .shots-grid{gap:20px 12px}
+ .shot-wide,.shot-small{grid-column:1/-1}
+ .shot-wide img,.shot-small img{height:auto}
+ .shot-full img{aspect-ratio:4/3}
+ .download{padding:44px 0}
+ .next{padding:48px 0}
+ .next .wrap,.support .wrap{grid-template-columns:minmax(0,1fr)}
+ .scale{max-width:300px}
+ .support{padding:48px 0}
  .pix-panel{padding:20px 16px}
 }
-@media(max-width:350px){.top nav{font-size:.78rem;gap:6px}.tour-controls{gap:7px}}
-@media(prefers-reduced-motion:reduce){.button{transition:none}}
-
-.a40-panel{border:1px solid #30333c;border-radius:10px;background:radial-gradient(ellipse at 50% 0%,#2b141b,#101116 65%);padding:clamp(20px,5vw,56px);text-align:center}.a40-panel h2{font-family:'Barlow Condensed',system-ui,sans-serif;font-size:clamp(2rem,5.5vw,4rem);font-weight:800;line-height:1.05;letter-spacing:.025em;color:#ff5965;margin:0 0 12px;text-wrap:balance}.a40-stage{display:grid;place-items:center;min-height:clamp(230px,36vw,350px);touch-action:pan-y}.a40-slide[hidden]{display:none}.a40-slide{animation:a40-in .4s ease-out}.a40-slide h3{font-family:'Barlow Condensed',system-ui,sans-serif;font-size:clamp(2.5rem,8vw,6rem);line-height:1;letter-spacing:-.025em;margin:0 0 18px;font-weight:800}.a40-slide:first-child h3{color:#ff303d}.a40-slide p{margin:auto;max-width:580px;font-size:clamp(.95rem,2vw,1.25rem)}.a40-note{font-size:.75rem;margin:18px auto 0}.a40-panel .tour-controls{max-width:620px;margin:auto}@keyframes a40-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){.a40-slide{animation:none}}.hero .button.secondary,.download-direct .button.secondary{background:transparent;border:1px solid #85858a;box-shadow:none;color:#fff}.hero .button.secondary:hover,.download-direct .button.secondary:hover{background:#ffffff12}.next-release{border-top:1px solid var(--line);margin-top:30px;padding-top:24px}.next-release .panel-kicker{display:block;color:var(--muted);font-size:.75rem;font-weight:700;letter-spacing:.12em}.next-release#tour{padding:24px 0 0}.next-release .social{display:inline-block;margin-top:18px}.support-grid .paypal-preview{grid-column:1/-1;margin-top:0}.support-grid .paypal-preview .paypal-mark{width:52px;height:52px}.download-direct p{margin-top:0}
-/* Final responsive and localization refinements */
-.language-switch select{border:1px solid #45464c;border-radius:0;padding:5px 9px;max-width:145px;color:var(--text)}
-.language-switch select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.hero .status{color:#fff;letter-spacing:.055em}
-.hero .intro-copy{max-width:570px;text-wrap:pretty}
-.hero .tagline{text-wrap:balance}
-.hero .actions .button{flex:1;min-width:0;text-align:center}
-.hero .actions{width:min(100%,440px)}
-.download-direct{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
-.download-direct p{margin:0}
-.next-release#tour{padding-top:28px;margin-top:32px;scroll-margin-top:12px}
-.a40-panel{border-radius:0;background:radial-gradient(ellipse at 50% 0%,#28151a,#101116 72%);padding:clamp(18px,4vw,44px)}
-.a40-panel h2,.a40-slide h3{font-family:var(--type-display);overflow-wrap:break-word;text-wrap:balance}
-.a40-panel h2{font-size:clamp(2rem,5vw,4rem);line-height:1.08}
-.a40-slide{width:100%;min-width:0}
-.a40-slide h3{font-size:clamp(2.3rem,7vw,5.8rem);line-height:1.03}
-.a40-slide p{text-wrap:pretty;line-height:1.45}
-.a40-stage{min-height:clamp(245px,32vw,330px)}
-.support-grid{align-items:start;gap:28px 55px}
-.support-grid .paypal-preview{margin-top:10px}
-.pix-options button[aria-pressed=true]{background:#173d38;border-color:#32bcad;color:#fff}
-@media(max-width:760px){
-.top .wrap{padding:7px 0 8px}
-.top nav{gap:6px;font-size:clamp(.74rem,3.7vw,.9rem)}
-.top nav .support{padding:7px 9px}
-.language-switch select{max-width:135px;min-height:36px}
-.hero{padding:34px 0 44px;min-height:0}
-.hero .actions{gap:9px}
-.hero .actions .button{padding:10px 8px;line-height:1.2}
-.hero .tagline{font-size:clamp(2.15rem,8.6vw,3.25rem)}
-.download-direct{display:grid;gap:12px}
-.download-direct .button{justify-self:start}
-.a40-panel h2{font-size:clamp(1.9rem,8vw,3rem)}
-.a40-slide h3{font-size:clamp(2.15rem,10vw,3.5rem)}
-.a40-stage{min-height:255px}
-.a40-panel .tour-controls{gap:6px}
-.a40-panel .tour-arrow{width:38px}
-.a40-panel .tour-toggle{min-width:60px;padding:6px}
-.a40-panel .tour-progress{gap:5px;font-size:.75rem}
-.support-grid{gap:20px}
-}
-@media(max-width:350px){.hero .actions{flex-direction:column}.hero .actions .button{width:100%}.a40-panel .tour-track{display:none}}
-@media(prefers-reduced-motion:reduce){.a40-slide{animation:none}}
-.a40-size{padding:clamp(20px,5vw,48px) 0 8px}.a40-size h3{font-family:var(--type-display);font-size:clamp(2rem,6vw,5rem);line-height:1.08;color:var(--red);margin:0;font-weight:800;text-wrap:balance}
+@media(max-width:360px){.pix-options{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<link rel="icon" type="image/webp" href="unbound-logo.webp">
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wordmark brand-link" href="#inicio" aria-label="UNBOUND — início" data-i18n-aria="homeLabel"><img src="unbound-logo.webp" alt="UNBOUND" width="1983" height="793"></a><nav aria-label="Menu principal" data-i18n-aria="navLabel"><a href="#inicio" data-i18n="navHome">Início</a><a href="#tour" data-i18n="navTour">Alpha 4.0</a><a href="#download" data-i18n="navDownload">Download</a><a class="support" href="#apoie" data-i18n="navSupport">Apoie</a></nav><div class="language-switch"><label for="site-language" class="sr-only" data-i18n="language">Idioma</label><svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><select id="site-language" aria-label="Idioma" data-i18n-aria="language"><option value="pt-BR" lang="pt-BR">Português (BR)</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="ko-KR" lang="ko-KR">한국어</option></select></div></div></header>
-<main class="wrap">
-<section id="inicio" class="hero" aria-labelledby="title">
-<div class="hero-backdrop" aria-hidden="true"><div class="frame"></div><div class="frame"></div><div class="frame"></div><div class="frame"></div></div>
-<div class="studio">n<b>4</b>sjx STUDIOS PRESENTS</div>
-<div class="hero-brand" id="hero-brand"><h1 id="title">UNBOUND</h1><img class="logo" id="official-logo" src="unbound-logo.webp" alt="UNBOUND — logotipo oficial" data-i18n-alt="logoAlt" width="1983" height="793" hidden fetchpriority="high"></div>
-<span class="status" data-i18n="status">ALPHA 4.0 · EM DESENVOLVIMENTO</span>
-<p class="tagline" data-i18n="tagline">Seu mundo. Suas escolhas.</p>
-<p class="intro-copy" data-i18n="intro">Um jogo independente de mundo aberto para Android. Explore uma ilha em constante evolução, por terra e pelo ar.</p>
-<div class="actions"><a class="button secondary" href="https://drive.google.com/drive/folders/1aztPoR859t8DM_UzrcrXo3lfRk_m9LDm" target="_blank" rel="noopener noreferrer" data-i18n="downloadGame">Download do jogo</a><a class="button" href="#apoie" data-i18n="supportProject">Apoie o projeto</a></div>
-<div class="hero-meta"><span>Android</span><span data-i18n="free">Gratuito</span><span data-i18n="offline">Offline</span></div>
-</section>
-
-<section id="download" class="section" aria-labelledby="download-title">
-<div class="eyebrow" data-i18n="downloadEyebrow">01 / JOGUE</div>
-<h2 id="download-title" data-i18n="navDownload">Download</h2>
-<div class="download-direct"><p data-i18n="downloadPending">Baixe as versões disponíveis no Google Drive.</p><a class="button secondary" href="https://drive.google.com/drive/folders/1aztPoR859t8DM_UzrcrXo3lfRk_m9LDm" target="_blank" rel="noopener noreferrer" data-i18n="downloadGame">Download do jogo</a></div><div id="tour" class="next-release" aria-labelledby="tour-title"><div class="a40-panel" id="a40-panel"><h2 id="tour-title" data-i18n="upcoming">EM BREVE: ALPHA 4.0</h2><div class="a40-size"><h3 data-i18n="a40h0">15x MAIOR QUE A ALPHA 3.3</h3><p data-i18n="a40MapSize">Uma ilha completamente reinventada, com aproximadamente 42 km² de área terrestre.</p></div></div><a class="social" href="https://www.tiktok.com/@unbound.game" data-i18n="devlogs">Acompanhe os devlogs no TikTok</a></div></section>
-<section id="apoie" class="section" aria-labelledby="support-title">
-<div class="eyebrow" data-i18n="supportEyebrow">02 / APOIE</div><div class="support-grid"><div class="support-copy">
-<h2 id="support-title" data-i18n="supportTitle">Apoie o futuro de UNBOUND.</h2>
-<p data-i18n="supportIntro">Sua contribuição ajuda a transformar UNBOUND em um mundo cada vez maior. Apoie o desenvolvimento independente e faça parte dessa evolução.</p>
-<p data-i18n="supportFree">O jogo continuará gratuito, offline e sem vantagens pagas.</p>
-</div><div class="panel pix-panel"><img class="pix-mark" src="pix-logo.webp" alt="Pix" width="500" height="177" loading="lazy"><span class="payment-region" data-i18n="paymentBrazil">BRASIL · BRL</span><h3 data-i18n="pixTitle">Contribuição via Pix</h3><p class="pix-note currency-notice" data-i18n="pixCurrency">Pagamentos em reais brasileiros (BRL). É necessário um aplicativo bancário compatível com Pix.</p><p data-i18n="pixChoose">Escolha quanto deseja contribuir.</p><div class="pix-options" role="group" aria-label="Valor da contribuição" data-i18n-aria="pixGroup"><button type="button" data-pix="0" aria-pressed="false">R$ 2</button><button type="button" data-pix="1" aria-pressed="true">R$ 5</button><button type="button" data-pix="2" aria-pressed="false">R$ 10</button><button type="button" data-pix="3" aria-pressed="false" data-i18n="pixOther">Outro</button></div><div id="pix-selected" class="pix-selected">R$ 5,00</div><svg id="pix-qr" class="pix-qr" viewBox="0 0 57 57" role="img" aria-label="QR Code Pix de R$ 5,00"><rect width="57" height="57" fill="white"/><path id="pix-path" fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM16 4h2v1h-2zM20 4h2v1h-2zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM35 4h3v1h-3zM40 4h2v1h-2zM44 4h1v1h-1zM46 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM19 5h3v1h-3zM23 5h2v1h-2zM26 5h1v1h-1zM33 5h1v1h-1zM36 5h1v1h-1zM38 5h7v1h-7zM46 5h1v1h-1zM52 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h2v1h-2zM17 6h2v1h-2zM21 6h2v1h-2zM25 6h2v1h-2zM28 6h3v1h-3zM32 6h1v1h-1zM34 6h2v1h-2zM37 6h2v1h-2zM41 6h1v1h-1zM43 6h2v1h-2zM46 6h1v1h-1zM48 6h3v1h-3zM52 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h2v1h-2zM20 7h4v1h-4zM25 7h2v1h-2zM29 7h1v1h-1zM32 7h1v1h-1zM34 7h1v1h-1zM37 7h1v1h-1zM40 7h1v1h-1zM43 7h1v1h-1zM46 7h1v1h-1zM48 7h3v1h-3zM52 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h1v1h-1zM17 8h1v1h-1zM22 8h9v1h-9zM32 8h2v1h-2zM35 8h4v1h-4zM41 8h1v1h-1zM46 8h1v1h-1zM48 8h3v1h-3zM52 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h5v1h-5zM18 9h2v1h-2zM22 9h2v1h-2zM26 9h1v1h-1zM30 9h1v1h-1zM32 9h1v1h-1zM34 9h1v1h-1zM37 9h3v1h-3zM42 9h1v1h-1zM46 9h1v1h-1zM52 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM36 10h1v1h-1zM38 10h1v1h-1zM40 10h1v1h-1zM42 10h1v1h-1zM44 10h1v1h-1zM46 10h7v1h-7zM13 11h3v1h-3zM18 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM26 11h1v1h-1zM30 11h6v1h-6zM39 11h1v1h-1zM42 11h2v1h-2zM4 12h1v1h-1zM6 12h1v1h-1zM10 12h2v1h-2zM13 12h4v1h-4zM19 12h1v1h-1zM23 12h1v1h-1zM26 12h7v1h-7zM34 12h1v1h-1zM39 12h2v1h-2zM42 12h1v1h-1zM44 12h1v1h-1zM47 12h1v1h-1zM50 12h1v1h-1zM52 12h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM9 13h1v1h-1zM12 13h2v1h-2zM16 13h1v1h-1zM20 13h5v1h-5zM26 13h2v1h-2zM30 13h2v1h-2zM36 13h1v1h-1zM39 13h2v1h-2zM42 13h1v1h-1zM45 13h1v1h-1zM47 13h1v1h-1zM50 13h2v1h-2zM7 14h6v1h-6zM14 14h2v1h-2zM17 14h2v1h-2zM21 14h2v1h-2zM24 14h1v1h-1zM27 14h2v1h-2zM30 14h3v1h-3zM35 14h2v1h-2zM38 14h2v1h-2zM43 14h3v1h-3zM47 14h2v1h-2zM50 14h3v1h-3zM5 15h2v1h-2zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h6v1h-6zM39 15h1v1h-1zM41 15h1v1h-1zM47 15h1v1h-1zM51 15h2v1h-2zM4 16h3v1h-3zM8 16h3v1h-3zM12 16h2v1h-2zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM22 16h3v1h-3zM26 16h4v1h-4zM31 16h2v1h-2zM36 16h1v1h-1zM38 16h1v1h-1zM40 16h1v1h-1zM45 16h3v1h-3zM49 16h1v1h-1zM51 16h2v1h-2zM6 17h1v1h-1zM8 17h1v1h-1zM16 17h1v1h-1zM18 17h2v1h-2zM22 17h5v1h-5zM28 17h5v1h-5zM39 17h2v1h-2zM44 17h3v1h-3zM4 18h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h5v1h-5zM36 18h1v1h-1zM39 18h1v1h-1zM45 18h1v1h-1zM51 18h2v1h-2zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h3v1h-3zM20 19h1v1h-1zM23 19h5v1h-5zM32 19h1v1h-1zM34 19h2v1h-2zM43 19h1v1h-1zM46 19h1v1h-1zM49 19h1v1h-1zM4 20h3v1h-3zM8 20h3v1h-3zM12 20h2v1h-2zM18 20h2v1h-2zM24 20h7v1h-7zM33 20h2v1h-2zM36 20h1v1h-1zM38 20h1v1h-1zM41 20h3v1h-3zM46 20h3v1h-3zM51 20h2v1h-2zM4 21h3v1h-3zM8 21h2v1h-2zM13 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM33 21h3v1h-3zM41 21h1v1h-1zM43 21h1v1h-1zM46 21h3v1h-3zM52 21h1v1h-1zM4 22h2v1h-2zM7 22h2v1h-2zM10 22h3v1h-3zM17 22h1v1h-1zM20 22h1v1h-1zM23 22h2v1h-2zM26 22h2v1h-2zM29 22h1v1h-1zM32 22h5v1h-5zM40 22h3v1h-3zM44 22h1v1h-1zM46 22h2v1h-2zM49 22h4v1h-4zM6 23h1v1h-1zM9 23h1v1h-1zM16 23h1v1h-1zM21 23h2v1h-2zM26 23h3v1h-3zM30 23h3v1h-3zM35 23h1v1h-1zM37 23h5v1h-5zM46 23h1v1h-1zM51 23h2v1h-2zM5 24h1v1h-1zM7 24h1v1h-1zM9 24h4v1h-4zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM24 24h2v1h-2zM27 24h5v1h-5zM34 24h2v1h-2zM39 24h2v1h-2zM42 24h3v1h-3zM46 24h5v1h-5zM52 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM14 25h7v1h-7zM24 25h2v1h-2zM27 25h4v1h-4zM35 25h3v1h-3zM39 25h1v1h-1zM41 25h1v1h-1zM43 25h2v1h-2zM47 25h2v1h-2zM51 25h1v1h-1zM8 26h8v1h-8zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h7v1h-7zM34 26h1v1h-1zM36 26h1v1h-1zM39 26h1v1h-1zM43 26h6v1h-6zM50 26h3v1h-3zM4 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM12 27h2v1h-2zM15 27h1v1h-1zM19 27h3v1h-3zM24 27h3v1h-3zM30 27h1v1h-1zM32 27h1v1h-1zM34 27h1v1h-1zM39 27h1v1h-1zM42 27h1v1h-1zM44 27h1v1h-1zM48 27h1v1h-1zM50 27h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h3v1h-3zM16 28h3v1h-3zM20 28h1v1h-1zM23 28h1v1h-1zM25 28h2v1h-2zM28 28h1v1h-1zM30 28h2v1h-2zM34 28h2v1h-2zM38 28h3v1h-3zM43 28h2v1h-2zM46 28h1v1h-1zM48 28h4v1h-4zM6 29h1v1h-1zM8 29h1v1h-1zM12 29h3v1h-3zM16 29h1v1h-1zM18 29h1v1h-1zM22 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM37 29h4v1h-4zM44 29h1v1h-1zM48 29h1v1h-1zM52 29h1v1h-1zM4 30h2v1h-2zM7 30h6v1h-6zM20 30h1v1h-1zM22 30h1v1h-1zM25 30h6v1h-6zM32 30h1v1h-1zM34 30h2v1h-2zM37 30h3v1h-3zM41 30h8v1h-8zM50 30h2v1h-2zM5 31h2v1h-2zM8 31h2v1h-2zM12 31h1v1h-1zM14 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM26 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM39 31h1v1h-1zM43 31h1v1h-1zM45 31h1v1h-1zM51 31h1v1h-1zM4 32h1v1h-1zM7 32h1v1h-1zM10 32h2v1h-2zM14 32h4v1h-4zM22 32h1v1h-1zM24 32h14v1h-14zM41 32h4v1h-4zM47 32h3v1h-3zM51 32h1v1h-1zM6 33h1v1h-1zM9 33h1v1h-1zM11 33h1v1h-1zM13 33h1v1h-1zM15 33h1v1h-1zM20 33h1v1h-1zM27 33h3v1h-3zM31 33h2v1h-2zM34 33h1v1h-1zM38 33h3v1h-3zM42 33h3v1h-3zM47 33h4v1h-4zM4 34h2v1h-2zM9 34h2v1h-2zM12 34h2v1h-2zM16 34h1v1h-1zM18 34h2v1h-2zM21 34h2v1h-2zM24 34h2v1h-2zM27 34h1v1h-1zM29 34h1v1h-1zM31 34h1v1h-1zM35 34h2v1h-2zM46 34h1v1h-1zM50 34h3v1h-3zM8 35h2v1h-2zM11 35h9v1h-9zM26 35h4v1h-4zM31 35h1v1h-1zM33 35h2v1h-2zM38 35h1v1h-1zM42 35h2v1h-2zM45 35h1v1h-1zM47 35h1v1h-1zM49 35h1v1h-1zM4 36h1v1h-1zM6 36h2v1h-2zM10 36h1v1h-1zM13 36h1v1h-1zM18 36h1v1h-1zM22 36h5v1h-5zM29 36h2v1h-2zM33 36h2v1h-2zM38 36h2v1h-2zM42 36h2v1h-2zM45 36h1v1h-1zM48 36h1v1h-1zM50 36h3v1h-3zM6 37h1v1h-1zM9 37h1v1h-1zM11 37h1v1h-1zM13 37h1v1h-1zM17 37h1v1h-1zM20 37h2v1h-2zM26 37h1v1h-1zM28 37h1v1h-1zM30 37h1v1h-1zM33 37h3v1h-3zM37 37h1v1h-1zM39 37h1v1h-1zM42 37h1v1h-1zM44 37h2v1h-2zM48 37h2v1h-2zM51 37h1v1h-1zM4 38h2v1h-2zM7 38h2v1h-2zM10 38h3v1h-3zM14 38h2v1h-2zM17 38h1v1h-1zM21 38h1v1h-1zM25 38h4v1h-4zM31 38h4v1h-4zM36 38h6v1h-6zM43 38h1v1h-1zM45 38h3v1h-3zM49 38h4v1h-4zM7 39h3v1h-3zM11 39h1v1h-1zM13 39h3v1h-3zM19 39h1v1h-1zM23 39h1v1h-1zM25 39h3v1h-3zM31 39h2v1h-2zM35 39h2v1h-2zM38 39h1v1h-1zM40 39h2v1h-2zM43 39h1v1h-1zM48 39h1v1h-1zM51 39h1v1h-1zM4 40h1v1h-1zM6 40h2v1h-2zM9 40h2v1h-2zM13 40h2v1h-2zM18 40h1v1h-1zM21 40h1v1h-1zM24 40h1v1h-1zM26 40h2v1h-2zM29 40h1v1h-1zM31 40h1v1h-1zM35 40h2v1h-2zM39 40h2v1h-2zM45 40h3v1h-3zM49 40h2v1h-2zM4 41h5v1h-5zM11 41h1v1h-1zM15 41h3v1h-3zM19 41h4v1h-4zM26 41h1v1h-1zM29 41h1v1h-1zM36 41h2v1h-2zM45 41h1v1h-1zM47 41h1v1h-1zM51 41h1v1h-1zM5 42h1v1h-1zM9 42h3v1h-3zM15 42h1v1h-1zM19 42h1v1h-1zM21 42h4v1h-4zM26 42h2v1h-2zM29 42h1v1h-1zM32 42h1v1h-1zM35 42h1v1h-1zM37 42h1v1h-1zM39 42h3v1h-3zM44 42h2v1h-2zM48 42h1v1h-1zM50 42h3v1h-3zM5 43h3v1h-3zM11 43h2v1h-2zM17 43h1v1h-1zM24 43h2v1h-2zM28 43h3v1h-3zM34 43h2v1h-2zM42 43h1v1h-1zM50 43h1v1h-1zM4 44h3v1h-3zM10 44h1v1h-1zM12 44h1v1h-1zM14 44h1v1h-1zM16 44h3v1h-3zM20 44h3v1h-3zM24 44h13v1h-13zM39 44h2v1h-2zM42 44h8v1h-8zM12 45h2v1h-2zM15 45h2v1h-2zM19 45h2v1h-2zM26 45h1v1h-1zM30 45h1v1h-1zM35 45h2v1h-2zM39 45h2v1h-2zM42 45h1v1h-1zM44 45h1v1h-1zM48 45h1v1h-1zM50 45h1v1h-1zM52 45h1v1h-1zM4 46h7v1h-7zM12 46h1v1h-1zM14 46h4v1h-4zM19 46h1v1h-1zM22 46h1v1h-1zM25 46h2v1h-2zM28 46h1v1h-1zM30 46h7v1h-7zM38 46h2v1h-2zM43 46h2v1h-2zM46 46h1v1h-1zM48 46h1v1h-1zM50 46h1v1h-1zM52 46h1v1h-1zM4 47h1v1h-1zM10 47h1v1h-1zM14 47h1v1h-1zM18 47h1v1h-1zM21 47h2v1h-2zM26 47h1v1h-1zM30 47h1v1h-1zM32 47h1v1h-1zM34 47h1v1h-1zM36 47h1v1h-1zM38 47h1v1h-1zM40 47h1v1h-1zM42 47h1v1h-1zM44 47h1v1h-1zM48 47h1v1h-1zM51 47h1v1h-1zM4 48h1v1h-1zM6 48h3v1h-3zM10 48h1v1h-1zM13 48h1v1h-1zM16 48h3v1h-3zM20 48h1v1h-1zM22 48h11v1h-11zM34 48h1v1h-1zM36 48h1v1h-1zM38 48h2v1h-2zM42 48h7v1h-7zM50 48h2v1h-2zM4 49h1v1h-1zM6 49h3v1h-3zM10 49h1v1h-1zM13 49h5v1h-5zM19 49h2v1h-2zM22 49h4v1h-4zM31 49h2v1h-2zM35 49h1v1h-1zM42 49h1v1h-1zM46 49h1v1h-1zM50 49h2v1h-2zM4 50h1v1h-1zM6 50h3v1h-3zM10 50h1v1h-1zM12 50h1v1h-1zM16 50h1v1h-1zM19 50h2v1h-2zM22 50h2v1h-2zM26 50h1v1h-1zM29 50h4v1h-4zM35 50h1v1h-1zM39 50h1v1h-1zM42 50h4v1h-4zM48 50h1v1h-1zM51 50h2v1h-2zM4 51h1v1h-1zM10 51h1v1h-1zM13 51h3v1h-3zM17 51h2v1h-2zM22 51h3v1h-3zM27 51h1v1h-1zM31 51h1v1h-1zM35 51h1v1h-1zM37 51h2v1h-2zM41 51h2v1h-2zM44 51h1v1h-1zM46 51h1v1h-1zM50 51h1v1h-1zM52 51h1v1h-1zM4 52h7v1h-7zM12 52h1v1h-1zM14 52h3v1h-3zM18 52h2v1h-2zM21 52h1v1h-1zM23 52h3v1h-3zM27 52h1v1h-1zM29 52h2v1h-2zM33 52h4v1h-4zM38 52h1v1h-1zM42 52h2v1h-2zM45 52h1v1h-1zM47 52h6v1h-6z"/></svg><p id="pix-help" class="pix-note" data-i18n="pixHelp">Escaneie com o app do seu banco ou copie o código Pix abaixo. Confira o destinatário e o valor antes de confirmar.</p><button type="button" class="pix-copy" id="pix-copy" data-i18n="pixCopy">Copiar código Pix</button><textarea class="pix-code" id="pix-code" rows="2" readonly aria-label="Código Pix Copia e Cola" data-i18n-aria="pixField">00020126580014BR.GOV.BCB.PIX0136febf238f-5dbe-4b04-a216-7a7acbb8bc9352040000530398654045.005802BR5925Jonas Roberto Farias Silv6009SAO PAULO62140510kpa3hNSEpV630458B4</textarea><p id="pix-feedback" class="pix-feedback" role="status" aria-live="polite"></p><p class="pix-note" data-i18n="pixNote">Apoio voluntário · Sem vantagens pagas. O pagamento é concluído no seu banco; este site não confirma recebimentos.</p><noscript><p data-i18n="pixNoScript">O QR e o código acima correspondem a R$ 5,00. Ative JavaScript para escolher outros valores.</p></noscript></div>
-<div class="paypal-preview panel"><div class="payment-brand"><img class="paypal-mark" src="paypal-logo.webp" alt="" width="300" height="300" loading="lazy"><div><h3>PayPal</h3><span class="payment-region" data-i18n="paymentInternational">INTERNACIONAL</span></div></div><p data-i18n="paypalDesc">Ainda não aceitamos contribuições internacionais. Pedimos desculpas e agradecemos pela compreensão.</p><span class="muted-label" data-i18n="paypalComing">Em breve</span></div>
+<header class="top"><div class="wrap">
+<a href="#inicio" aria-label="UNBOUND — início" data-i18n-aria="homeLabel"><img class="logo" src="unbound-logo.webp" alt="UNBOUND" width="1983" height="793"></a>
+<nav aria-label="Menu principal" data-i18n-aria="navLabel"><a href="#jogo" data-i18n="navGame">O jogo</a><a href="#download" data-i18n="navDownload">Download</a><a href="#tour" data-i18n="navTour">Alpha 4.0</a><a href="#apoie" data-i18n="navSupport">Apoie</a></nav>
+<div class="language-switch"><select id="site-language" aria-label="Idioma" data-i18n-aria="language"><option value="pt-BR" lang="pt-BR">Português (BR)</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="ko-KR" lang="ko-KR">한국어</option></select></div>
+</div></header>
+<main>
+<section id="inicio" class="hero">
+<img class="hero-photo" src="unbound-bridge.webp" alt="" width="1600" height="720" fetchpriority="high">
+<div class="wrap">
+<h1><img class="logo" src="unbound-logo.webp" alt="UNBOUND" width="1983" height="793"></h1>
+<p class="tagline" data-i18n="tagline">Dirija, voe e explore a ilha.</p>
+<p class="intro" data-i18n="intro">Um jogo de mundo aberto para Android. Pegue um carro em Lumen, atravesse a ponte ou decole do Aeroporto Sol. É grátis e funciona sem internet.</p>
+<div class="actions"><a class="button" href="https://drive.google.com/drive/folders/1aztPoR859t8DM_UzrcrXo3lfRk_m9LDm" target="_blank" rel="noopener noreferrer" data-i18n="downloadGame">Baixar o jogo</a><a class="text-link" href="#apoie" data-i18n="supportProject">Apoie o projeto</a></div>
 </div>
 </section>
+
+<section id="jogo" class="shots" aria-labelledby="shots-title"><div class="wrap">
+<div class="shots-head"><h2 id="shots-title" data-i18n="shotsTitle">Lugares da ilha</h2><p data-i18n="shotsNote">Capturas da Alpha 3.2</p></div>
+<div class="shots-grid">
+<figure class="shot-full"><img src="unbound-car-action.webp" width="1600" height="720" loading="lazy" alt="Um carro esportivo em meio às ruas e construções coloridas do mundo low-poly." data-i18n-alt="carAlt"><figcaption data-i18n="carTitle">Nas ruas de Lumen</figcaption></figure>
+<figure class="shot-wide"><img src="unbound-alder-dam.webp" width="1600" height="720" loading="lazy" alt="A água desce pela barragem entre encostas, criando uma paisagem diferente da cidade." data-i18n-alt="damAlt"><figcaption data-i18n="damTitle">Represa Alder</figcaption></figure>
+<figure class="shot-small"><img src="unbound-ironport.webp" width="1600" height="720" loading="lazy" alt="Guindastes, contêineres e estruturas industriais compõem a área portuária da ilha." data-i18n-alt="portAlt"><figcaption data-i18n="portTitle">Ironport</figcaption></figure>
+<figure class="shot-small"><img src="unbound-airport.webp" width="1600" height="720" loading="lazy" alt="Aeronaves no Aeroporto Sol ao pôr do sol" data-i18n-alt="airportAlt"><figcaption data-i18n="airportTitle">Aeroporto Sol</figcaption></figure>
+<figure class="shot-wide"><img src="unbound-in-flight.webp" width="1600" height="720" loading="lazy" alt="Uma perspectiva aérea das estradas, áreas urbanas e paisagens da ilha." data-i18n-alt="flightAlt"><figcaption data-i18n="flightTitle">Voando sobre a ilha</figcaption></figure>
+</div>
+</div></section>
+
+<section id="download" class="download" aria-labelledby="download-title"><div class="wrap">
+<div><h2 id="download-title" data-i18n="downloadGame">Baixar o jogo</h2><p data-i18n="downloadPending">As versões disponíveis ficam em uma pasta do Google Drive. O jogo é só para Android.</p></div>
+<a class="button" href="https://drive.google.com/drive/folders/1aztPoR859t8DM_UzrcrXo3lfRk_m9LDm" target="_blank" rel="noopener noreferrer" data-i18n="downloadDrive">Baixar no Google Drive</a>
+</div></section>
+
+<section id="tour" class="next" aria-labelledby="tour-title"><div class="wrap">
+<div><h2 id="tour-title" data-i18n="upcoming">Alpha 4.0: uma ilha 15 vezes maior</h2><p data-i18n="a40MapSize">A ilha nova tem cerca de 42 km² de terra. A da Alpha 3.3 cabe nela umas 15 vezes. Ainda está em desenvolvimento.</p><a class="text-link" href="https://www.tiktok.com/@unbound.game" data-i18n="devlogs">Ver os devlogs no TikTok</a></div>
+<div class="scale" role="img" aria-label="Comparação de área em escala: a ilha da Alpha 4.0 é 15 vezes maior que a da Alpha 3.3" data-i18n-aria="scaleLabel"><span class="scale-new"><span data-i18n="navTour">Alpha 4.0</span><br>≈ 42 km²</span><span class="scale-old" data-i18n="alpha33">Alpha 3.3</span></div>
+</div></section>
+
+<section id="apoie" class="support" aria-labelledby="support-title"><div class="wrap">
+<div class="support-copy"><h2 id="support-title" data-i18n="supportTitle">Ajude a fazer o UNBOUND</h2><p data-i18n="supportIntro">O UNBOUND é grátis e não vende vantagens. Se você curte o jogo, um Pix de qualquer valor ajuda no desenvolvimento.</p><p class="abroad" data-i18n="abroad">Fora do Brasil: ainda não dá para contribuir. O PayPal deve chegar em breve.</p></div>
+<div class="pix-panel"><img class="pix-mark" src="pix-logo.webp" alt="Pix" width="500" height="177" loading="lazy"><h3 data-i18n="pixTitle">Contribuição via Pix</h3><p class="pix-note currency-notice" data-i18n="pixCurrency">Pagamentos em reais brasileiros (BRL). É necessário um aplicativo bancário compatível com Pix.</p><p data-i18n="pixChoose">Escolha quanto deseja contribuir.</p><div class="pix-options" role="group" aria-label="Valor da contribuição" data-i18n-aria="pixGroup"><button type="button" data-pix="0" aria-pressed="false">R$ 2</button><button type="button" data-pix="1" aria-pressed="true">R$ 5</button><button type="button" data-pix="2" aria-pressed="false">R$ 10</button><button type="button" data-pix="3" aria-pressed="false" data-i18n="pixOther">Outro</button></div><div id="pix-selected" class="pix-selected">R$ 5,00</div><svg id="pix-qr" class="pix-qr" viewBox="0 0 57 57" role="img" aria-label="QR Code Pix de R$ 5,00"><rect width="57" height="57" fill="white"/><path id="pix-path" fill="black" d="M4 4h7v1h-7zM12 4h1v1h-1zM16 4h2v1h-2zM20 4h2v1h-2zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM35 4h3v1h-3zM40 4h2v1h-2zM44 4h1v1h-1zM46 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h3v1h-3zM19 5h3v1h-3zM23 5h2v1h-2zM26 5h1v1h-1zM33 5h1v1h-1zM36 5h1v1h-1zM38 5h7v1h-7zM46 5h1v1h-1zM52 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h2v1h-2zM17 6h2v1h-2zM21 6h2v1h-2zM25 6h2v1h-2zM28 6h3v1h-3zM32 6h1v1h-1zM34 6h2v1h-2zM37 6h2v1h-2zM41 6h1v1h-1zM43 6h2v1h-2zM46 6h1v1h-1zM48 6h3v1h-3zM52 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h2v1h-2zM20 7h4v1h-4zM25 7h2v1h-2zM29 7h1v1h-1zM32 7h1v1h-1zM34 7h1v1h-1zM37 7h1v1h-1zM40 7h1v1h-1zM43 7h1v1h-1zM46 7h1v1h-1zM48 7h3v1h-3zM52 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM13 8h1v1h-1zM17 8h1v1h-1zM22 8h9v1h-9zM32 8h2v1h-2zM35 8h4v1h-4zM41 8h1v1h-1zM46 8h1v1h-1zM48 8h3v1h-3zM52 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h5v1h-5zM18 9h2v1h-2zM22 9h2v1h-2zM26 9h1v1h-1zM30 9h1v1h-1zM32 9h1v1h-1zM34 9h1v1h-1zM37 9h3v1h-3zM42 9h1v1h-1zM46 9h1v1h-1zM52 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM36 10h1v1h-1zM38 10h1v1h-1zM40 10h1v1h-1zM42 10h1v1h-1zM44 10h1v1h-1zM46 10h7v1h-7zM13 11h3v1h-3zM18 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM26 11h1v1h-1zM30 11h6v1h-6zM39 11h1v1h-1zM42 11h2v1h-2zM4 12h1v1h-1zM6 12h1v1h-1zM10 12h2v1h-2zM13 12h4v1h-4zM19 12h1v1h-1zM23 12h1v1h-1zM26 12h7v1h-7zM34 12h1v1h-1zM39 12h2v1h-2zM42 12h1v1h-1zM44 12h1v1h-1zM47 12h1v1h-1zM50 12h1v1h-1zM52 12h1v1h-1zM4 13h1v1h-1zM6 13h1v1h-1zM9 13h1v1h-1zM12 13h2v1h-2zM16 13h1v1h-1zM20 13h5v1h-5zM26 13h2v1h-2zM30 13h2v1h-2zM36 13h1v1h-1zM39 13h2v1h-2zM42 13h1v1h-1zM45 13h1v1h-1zM47 13h1v1h-1zM50 13h2v1h-2zM7 14h6v1h-6zM14 14h2v1h-2zM17 14h2v1h-2zM21 14h2v1h-2zM24 14h1v1h-1zM27 14h2v1h-2zM30 14h3v1h-3zM35 14h2v1h-2zM38 14h2v1h-2zM43 14h3v1h-3zM47 14h2v1h-2zM50 14h3v1h-3zM5 15h2v1h-2zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM24 15h1v1h-1zM27 15h6v1h-6zM39 15h1v1h-1zM41 15h1v1h-1zM47 15h1v1h-1zM51 15h2v1h-2zM4 16h3v1h-3zM8 16h3v1h-3zM12 16h2v1h-2zM16 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM22 16h3v1h-3zM26 16h4v1h-4zM31 16h2v1h-2zM36 16h1v1h-1zM38 16h1v1h-1zM40 16h1v1h-1zM45 16h3v1h-3zM49 16h1v1h-1zM51 16h2v1h-2zM6 17h1v1h-1zM8 17h1v1h-1zM16 17h1v1h-1zM18 17h2v1h-2zM22 17h5v1h-5zM28 17h5v1h-5zM39 17h2v1h-2zM44 17h3v1h-3zM4 18h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM28 18h5v1h-5zM36 18h1v1h-1zM39 18h1v1h-1zM45 18h1v1h-1zM51 18h2v1h-2zM5 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM16 19h3v1h-3zM20 19h1v1h-1zM23 19h5v1h-5zM32 19h1v1h-1zM34 19h2v1h-2zM43 19h1v1h-1zM46 19h1v1h-1zM49 19h1v1h-1zM4 20h3v1h-3zM8 20h3v1h-3zM12 20h2v1h-2zM18 20h2v1h-2zM24 20h7v1h-7zM33 20h2v1h-2zM36 20h1v1h-1zM38 20h1v1h-1zM41 20h3v1h-3zM46 20h3v1h-3zM51 20h2v1h-2zM4 21h3v1h-3zM8 21h2v1h-2zM13 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM28 21h1v1h-1zM33 21h3v1h-3zM41 21h1v1h-1zM43 21h1v1h-1zM46 21h3v1h-3zM52 21h1v1h-1zM4 22h2v1h-2zM7 22h2v1h-2zM10 22h3v1h-3zM17 22h1v1h-1zM20 22h1v1h-1zM23 22h2v1h-2zM26 22h2v1h-2zM29 22h1v1h-1zM32 22h5v1h-5zM40 22h3v1h-3zM44 22h1v1h-1zM46 22h2v1h-2zM49 22h4v1h-4zM6 23h1v1h-1zM9 23h1v1h-1zM16 23h1v1h-1zM21 23h2v1h-2zM26 23h3v1h-3zM30 23h3v1h-3zM35 23h1v1h-1zM37 23h5v1h-5zM46 23h1v1h-1zM51 23h2v1h-2zM5 24h1v1h-1zM7 24h1v1h-1zM9 24h4v1h-4zM15 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM21 24h1v1h-1zM24 24h2v1h-2zM27 24h5v1h-5zM34 24h2v1h-2zM39 24h2v1h-2zM42 24h3v1h-3zM46 24h5v1h-5zM52 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM14 25h7v1h-7zM24 25h2v1h-2zM27 25h4v1h-4zM35 25h3v1h-3zM39 25h1v1h-1zM41 25h1v1h-1zM43 25h2v1h-2zM47 25h2v1h-2zM51 25h1v1h-1zM8 26h8v1h-8zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h7v1h-7zM34 26h1v1h-1zM36 26h1v1h-1zM39 26h1v1h-1zM43 26h6v1h-6zM50 26h3v1h-3zM4 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM12 27h2v1h-2zM15 27h1v1h-1zM19 27h3v1h-3zM24 27h3v1h-3zM30 27h1v1h-1zM32 27h1v1h-1zM34 27h1v1h-1zM39 27h1v1h-1zM42 27h1v1h-1zM44 27h1v1h-1zM48 27h1v1h-1zM50 27h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h3v1h-3zM16 28h3v1h-3zM20 28h1v1h-1zM23 28h1v1h-1zM25 28h2v1h-2zM28 28h1v1h-1zM30 28h2v1h-2zM34 28h2v1h-2zM38 28h3v1h-3zM43 28h2v1h-2zM46 28h1v1h-1zM48 28h4v1h-4zM6 29h1v1h-1zM8 29h1v1h-1zM12 29h3v1h-3zM16 29h1v1h-1zM18 29h1v1h-1zM22 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM32 29h1v1h-1zM34 29h1v1h-1zM37 29h4v1h-4zM44 29h1v1h-1zM48 29h1v1h-1zM52 29h1v1h-1zM4 30h2v1h-2zM7 30h6v1h-6zM20 30h1v1h-1zM22 30h1v1h-1zM25 30h6v1h-6zM32 30h1v1h-1zM34 30h2v1h-2zM37 30h3v1h-3zM41 30h8v1h-8zM50 30h2v1h-2zM5 31h2v1h-2zM8 31h2v1h-2zM12 31h1v1h-1zM14 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM26 31h1v1h-1zM29 31h1v1h-1zM31 31h1v1h-1zM39 31h1v1h-1zM43 31h1v1h-1zM45 31h1v1h-1zM51 31h1v1h-1zM4 32h1v1h-1zM7 32h1v1h-1zM10 32h2v1h-2zM14 32h4v1h-4zM22 32h1v1h-1zM24 32h14v1h-14zM41 32h4v1h-4zM47 32h3v1h-3zM51 32h1v1h-1zM6 33h1v1h-1zM9 33h1v1h-1zM11 33h1v1h-1zM13 33h1v1h-1zM15 33h1v1h-1zM20 33h1v1h-1zM27 33h3v1h-3zM31 33h2v1h-2zM34 33h1v1h-1zM38 33h3v1h-3zM42 33h3v1h-3zM47 33h4v1h-4zM4 34h2v1h-2zM9 34h2v1h-2zM12 34h2v1h-2zM16 34h1v1h-1zM18 34h2v1h-2zM21 34h2v1h-2zM24 34h2v1h-2zM27 34h1v1h-1zM29 34h1v1h-1zM31 34h1v1h-1zM35 34h2v1h-2zM46 34h1v1h-1zM50 34h3v1h-3zM8 35h2v1h-2zM11 35h9v1h-9zM26 35h4v1h-4zM31 35h1v1h-1zM33 35h2v1h-2zM38 35h1v1h-1zM42 35h2v1h-2zM45 35h1v1h-1zM47 35h1v1h-1zM49 35h1v1h-1zM4 36h1v1h-1zM6 36h2v1h-2zM10 36h1v1h-1zM13 36h1v1h-1zM18 36h1v1h-1zM22 36h5v1h-5zM29 36h2v1h-2zM33 36h2v1h-2zM38 36h2v1h-2zM42 36h2v1h-2zM45 36h1v1h-1zM48 36h1v1h-1zM50 36h3v1h-3zM6 37h1v1h-1zM9 37h1v1h-1zM11 37h1v1h-1zM13 37h1v1h-1zM17 37h1v1h-1zM20 37h2v1h-2zM26 37h1v1h-1zM28 37h1v1h-1zM30 37h1v1h-1zM33 37h3v1h-3zM37 37h1v1h-1zM39 37h1v1h-1zM42 37h1v1h-1zM44 37h2v1h-2zM48 37h2v1h-2zM51 37h1v1h-1zM4 38h2v1h-2zM7 38h2v1h-2zM10 38h3v1h-3zM14 38h2v1h-2zM17 38h1v1h-1zM21 38h1v1h-1zM25 38h4v1h-4zM31 38h4v1h-4zM36 38h6v1h-6zM43 38h1v1h-1zM45 38h3v1h-3zM49 38h4v1h-4zM7 39h3v1h-3zM11 39h1v1h-1zM13 39h3v1h-3zM19 39h1v1h-1zM23 39h1v1h-1zM25 39h3v1h-3zM31 39h2v1h-2zM35 39h2v1h-2zM38 39h1v1h-1zM40 39h2v1h-2zM43 39h1v1h-1zM48 39h1v1h-1zM51 39h1v1h-1zM4 40h1v1h-1zM6 40h2v1h-2zM9 40h2v1h-2zM13 40h2v1h-2zM18 40h1v1h-1zM21 40h1v1h-1zM24 40h1v1h-1zM26 40h2v1h-2zM29 40h1v1h-1zM31 40h1v1h-1zM35 40h2v1h-2zM39 40h2v1h-2zM45 40h3v1h-3zM49 40h2v1h-2zM4 41h5v1h-5zM11 41h1v1h-1zM15 41h3v1h-3zM19 41h4v1h-4zM26 41h1v1h-1zM29 41h1v1h-1zM36 41h2v1h-2zM45 41h1v1h-1zM47 41h1v1h-1zM51 41h1v1h-1zM5 42h1v1h-1zM9 42h3v1h-3zM15 42h1v1h-1zM19 42h1v1h-1zM21 42h4v1h-4zM26 42h2v1h-2zM29 42h1v1h-1zM32 42h1v1h-1zM35 42h1v1h-1zM37 42h1v1h-1zM39 42h3v1h-3zM44 42h2v1h-2zM48 42h1v1h-1zM50 42h3v1h-3zM5 43h3v1h-3zM11 43h2v1h-2zM17 43h1v1h-1zM24 43h2v1h-2zM28 43h3v1h-3zM34 43h2v1h-2zM42 43h1v1h-1zM50 43h1v1h-1zM4 44h3v1h-3zM10 44h1v1h-1zM12 44h1v1h-1zM14 44h1v1h-1zM16 44h3v1h-3zM20 44h3v1h-3zM24 44h13v1h-13zM39 44h2v1h-2zM42 44h8v1h-8zM12 45h2v1h-2zM15 45h2v1h-2zM19 45h2v1h-2zM26 45h1v1h-1zM30 45h1v1h-1zM35 45h2v1h-2zM39 45h2v1h-2zM42 45h1v1h-1zM44 45h1v1h-1zM48 45h1v1h-1zM50 45h1v1h-1zM52 45h1v1h-1zM4 46h7v1h-7zM12 46h1v1h-1zM14 46h4v1h-4zM19 46h1v1h-1zM22 46h1v1h-1zM25 46h2v1h-2zM28 46h1v1h-1zM30 46h7v1h-7zM38 46h2v1h-2zM43 46h2v1h-2zM46 46h1v1h-1zM48 46h1v1h-1zM50 46h1v1h-1zM52 46h1v1h-1zM4 47h1v1h-1zM10 47h1v1h-1zM14 47h1v1h-1zM18 47h1v1h-1zM21 47h2v1h-2zM26 47h1v1h-1zM30 47h1v1h-1zM32 47h1v1h-1zM34 47h1v1h-1zM36 47h1v1h-1zM38 47h1v1h-1zM40 47h1v1h-1zM42 47h1v1h-1zM44 47h1v1h-1zM48 47h1v1h-1zM51 47h1v1h-1zM4 48h1v1h-1zM6 48h3v1h-3zM10 48h1v1h-1zM13 48h1v1h-1zM16 48h3v1h-3zM20 48h1v1h-1zM22 48h11v1h-11zM34 48h1v1h-1zM36 48h1v1h-1zM38 48h2v1h-2zM42 48h7v1h-7zM50 48h2v1h-2zM4 49h1v1h-1zM6 49h3v1h-3zM10 49h1v1h-1zM13 49h5v1h-5zM19 49h2v1h-2zM22 49h4v1h-4zM31 49h2v1h-2zM35 49h1v1h-1zM42 49h1v1h-1zM46 49h1v1h-1zM50 49h2v1h-2zM4 50h1v1h-1zM6 50h3v1h-3zM10 50h1v1h-1zM12 50h1v1h-1zM16 50h1v1h-1zM19 50h2v1h-2zM22 50h2v1h-2zM26 50h1v1h-1zM29 50h4v1h-4zM35 50h1v1h-1zM39 50h1v1h-1zM42 50h4v1h-4zM48 50h1v1h-1zM51 50h2v1h-2zM4 51h1v1h-1zM10 51h1v1h-1zM13 51h3v1h-3zM17 51h2v1h-2zM22 51h3v1h-3zM27 51h1v1h-1zM31 51h1v1h-1zM35 51h1v1h-1zM37 51h2v1h-2zM41 51h2v1h-2zM44 51h1v1h-1zM46 51h1v1h-1zM50 51h1v1h-1zM52 51h1v1h-1zM4 52h7v1h-7zM12 52h1v1h-1zM14 52h3v1h-3zM18 52h2v1h-2zM21 52h1v1h-1zM23 52h3v1h-3zM27 52h1v1h-1zM29 52h2v1h-2zM33 52h4v1h-4zM38 52h1v1h-1zM42 52h2v1h-2zM45 52h1v1h-1zM47 52h6v1h-6z"/></svg><p id="pix-help" class="pix-note" data-i18n="pixHelp">Escaneie com o app do seu banco ou copie o código Pix abaixo. Confira o destinatário e o valor antes de confirmar.</p><button type="button" class="pix-copy" id="pix-copy" data-i18n="pixCopy">Copiar código Pix</button><textarea class="pix-code" id="pix-code" rows="2" readonly aria-label="Código Pix Copia e Cola" data-i18n-aria="pixField">00020126580014BR.GOV.BCB.PIX0136febf238f-5dbe-4b04-a216-7a7acbb8bc9352040000530398654045.005802BR5925Jonas Roberto Farias Silv6009SAO PAULO62140510kpa3hNSEpV630458B4</textarea><p id="pix-feedback" class="pix-feedback" role="status" aria-live="polite"></p><p class="pix-note" data-i18n="pixNote">O pagamento é concluído no seu banco. Este site não confirma recebimentos.</p><noscript><p data-i18n="pixNoScript">O QR e o código acima correspondem a R$ 5,00. Ative JavaScript para escolher outros valores.</p></noscript></div>
+</div></section>
 </main>
-<footer><div class="wrap"><div class="footer-brand"><a class="brand-link" href="#inicio" aria-label="UNBOUND — início" data-i18n-aria="homeLabel"><img src="unbound-logo.webp" alt="UNBOUND" width="1983" height="793" loading="lazy"></a><span>n4sjx Studios</span></div><a href="https://www.tiktok.com/@unbound.game">TikTok ↗</a></div></footer>
+<footer><div class="wrap"><a href="#inicio" aria-label="UNBOUND — início" data-i18n-aria="homeLabel"><img class="logo" src="unbound-logo.webp" alt="UNBOUND" width="1983" height="793"></a><span>n4sjx Studios</span><a class="text-link" href="https://www.tiktok.com/@unbound.game">TikTok</a></div></footer>
 <script>
-const languageRows={"pageTitle":["UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios"],"navHome":["Início","Home","Inicio","홈"],"navDownload":["Download","Download","Descargar","다운로드"],"navSupport":["Apoie","Support","Apoyar","후원"],"navTour":["Alpha 4.0","Alpha 4.0","Alpha 4.0","알파 4.0"],"language":["Idioma","Language","Idioma","언어"],"navLabel":["Menu principal","Main navigation","Menú principal","주 메뉴"],"homeLabel":["UNBOUND — início","UNBOUND — home","UNBOUND — inicio","UNBOUND — 홈"],"logoAlt":["UNBOUND — logotipo oficial","UNBOUND — official logo","UNBOUND — logotipo oficial","UNBOUND — 공식 로고"],"status":["ALPHA 4.0 · EM DESENVOLVIMENTO","ALPHA 4.0 · IN DEVELOPMENT","ALPHA 4.0 · EN DESARROLLO","알파 4.0 · 개발 중"],"tagline":["Seu mundo. Suas escolhas.","Your world. Your choices.","Tu mundo. Tus decisiones.","당신의 세계. 당신의 선택."],"intro":["Um jogo independente de mundo aberto para Android. Explore uma ilha em constante evolução, por terra e pelo ar.","An independent open-world game for Android. Explore an evolving island by land and air.","Un juego independiente de mundo abierto para Android. Explora una isla en constante evolución, por tierra y por aire.","Android용 인디 오픈 월드 게임. 끊임없이 변화하는 섬을 육지와 하늘에서 탐험하세요."],"downloadGame":["Download do jogo","Download the game","Descargar el juego","게임 다운로드"],"supportProject":["Apoie o projeto","Support the project","Apoya el proyecto","프로젝트 후원"],"free":["Gratuito","Free","Gratis","무료"],"offline":["Offline","Offline","Sin conexión","오프라인"],"tourEyebrow":["01 / EXPLORE","01 / EXPLORE","01 / EXPLORA","01 / 탐험"],"tourTitle":["Alpha 3.2 Tour","Alpha 3.2 Tour","Tour Alpha 3.2","알파 3.2 투어"],"tourIntro":["Conheça a ilha de UNBOUND através da coleção de imagens da Alpha 3.2. Estas imagens mostram o mundo antes da próxima atualização.","Explore UNBOUND's island through the Alpha 3.2 image collection. These images showcase the world before the next update.","Conoce la isla de UNBOUND a través de la colección de imágenes de la Alpha 3.2. Estas imágenes muestran el mundo antes de la próxima actualización.","알파 3.2 이미지 컬렉션으로 UNBOUND의 섬을 둘러보세요. 다음 업데이트 이전의 세계를 보여 주는 이미지입니다."],"tourHint":["Use as setas ou deslize para explorar. Toque na foto para ampliar.","Use the arrows or swipe to explore. Select the photo to enlarge it.","Usa las flechas o desliza para explorar. Toca la foto para ampliarla.","화살표를 누르거나 좌우로 밀어 탐험하세요. 사진을 선택하면 확대됩니다."],"cityTitle":["Centro de Lumen","Downtown Lumen","Centro de Lumen","Lumen 도심"],"cityDesc":["O coração urbano da ilha, com avenidas, edifícios e um horizonte marcado por torres.","The urban heart of the island, with avenues, buildings and a skyline shaped by towers.","El corazón urbano de la isla, con avenidas, edificios y un horizonte marcado por torres.","대로와 건물, 고층 빌딩이 빚어내는 스카이라인이 있는 섬의 도심입니다."],"cityAlt":["Vista aérea do centro de Lumen","Aerial view of Downtown Lumen","Vista aérea del centro de Lumen","Lumen 도심의 항공 전경"],"airportTitle":["Aeroporto Sol","Sol Airport","Aeropuerto Sol","Sol 공항"],"airportDesc":["O aeroporto civil da ilha, com terminal, aeronaves e pistas para explorar o mundo pelo ar.","The island's civilian airport, with a terminal, aircraft and runways for exploring the world from above.","El aeropuerto civil de la isla, con terminal, aeronaves y pistas para explorar el mundo desde el aire.","터미널, 항공기, 활주로를 갖춘 민간 공항으로 하늘에서 섬을 탐험할 수 있습니다."],"airportAlt":["Aeronaves no Aeroporto Sol ao pôr do sol","Aircraft at Sol Airport at sunset","Aeronaves en el Aeropuerto Sol al atardecer","해 질 무렵 Sol 공항의 항공기"],"bridgeTitle":["Travessias da ilha","Across the island","Travesías por la isla","섬을 가로지르는 길"],"bridgeDesc":["Pontes e estradas conectam diferentes regiões, oferecendo novas perspectivas durante cada viagem.","Bridges and roads connect different regions, revealing new perspectives along the way.","Puentes y carreteras conectan distintas regiones y ofrecen nuevas perspectivas durante cada viaje.","다리와 도로가 섬의 여러 지역을 연결하며 이동할 때마다 새로운 풍경을 보여줍니다."],"bridgeAlt":["Ponte suspensa com a cidade ao fundo","Suspension bridge with the city in the background","Puente colgante con la ciudad al fondo","도시를 배경으로 한 현수교"],"nightTitle":["A ilha à noite","The island at night","La isla de noche","섬의 야경"],"nightDesc":["O ciclo de dia e noite transforma a atmosfera do mundo, com iluminação urbana e novas paisagens após o anoitecer.","The day-night cycle transforms the world's atmosphere, with urban lighting and new views after dark.","El ciclo de día y noche transforma la atmósfera del mundo, con iluminación urbana y nuevas vistas al anochecer.","낮과 밤의 변화가 세계의 분위기를 바꾸며, 해가 진 뒤에는 도시의 조명과 새로운 풍경을 감상할 수 있습니다."],"nightAlt":["Captura noturna da Alpha 3.2","Nighttime screenshot from Alpha 3.2","Captura nocturna de la Alpha 3.2","알파 3.2의 야간 게임 화면"],"enlarge":["Ampliar imagem","Enlarge image","Ampliar imagen","이미지 확대"],"downloadEyebrow":["01 / JOGUE","01 / PLAY","01 / JUEGA","01 / 플레이"],"downloadPending":["Baixe as versões disponíveis no Google Drive.","Download available builds from Google Drive.","Descarga las versiones disponibles en Google Drive.","Google Drive에서 이용 가능한 버전을 다운로드하세요."],"soon":["Em breve","Coming soon","Próximamente","출시 예정"],"nextUpdate":["PRÓXIMA ATUALIZAÇÃO","NEXT UPDATE","PRÓXIMA ACTUALIZACIÓN","다음 업데이트"],"devlogs":["Acompanhe os devlogs no TikTok","Follow the devlogs on TikTok","Sigue los diarios de desarrollo en TikTok","TikTok에서 개발 일지 보기"],"supportEyebrow":["02 / APOIE","02 / SUPPORT","02 / APOYA","02 / 후원"],"supportTitle":["Apoie o futuro de UNBOUND.","Support the future of UNBOUND.","Apoya el futuro de UNBOUND.","UNBOUND의 미래를 후원하세요."],"supportIntro":["Sua contribuição ajuda a transformar UNBOUND em um mundo cada vez maior. Apoie o desenvolvimento independente e faça parte dessa evolução.","Your contribution helps UNBOUND grow into a bigger world. Support independent development and be part of its evolution.","Tu contribución ayuda a convertir UNBOUND en un mundo cada vez mayor. Apoya el desarrollo independiente y forma parte de su evolución.","여러분의 후원은 UNBOUND의 세계를 더욱 넓혀 줍니다. 독립 개발을 지원하고 그 발전에 함께하세요."],"supportFree":["O jogo continuará gratuito, offline e sem vantagens pagas.","The game will remain free, offline and without paid advantages.","El juego seguirá siendo gratuito, sin conexión y sin ventajas de pago.","게임은 계속 무료이며 오프라인으로 플레이할 수 있고 유료 혜택은 없습니다."],"pixTitle":["Contribuição via Pix","Support via Pix","Contribución mediante Pix","Pix 후원"],"pixChoose":["Escolha quanto deseja contribuir.","Choose how much you would like to contribute.","Elige cuánto deseas aportar.","후원할 금액을 선택하세요."],"pixGroup":["Valor da contribuição","Contribution amount","Importe de la contribución","후원 금액"],"pixOther":["Outro","Other","Otro","기타"],"pixFree":["Valor livre","Any amount","Importe libre","자유 금액"],"pixHelp":["Escaneie com o app do seu banco ou copie o código Pix abaixo. Confira o destinatário e o valor antes de confirmar.","Scan with a Pix-compatible banking app or copy the Pix code below. Verify the recipient and amount before confirming.","Escanea con una app bancaria compatible con Pix o copia el código de abajo. Verifica el destinatario y el importe antes de confirmar.","Pix를 지원하는 은행 앱에서 스캔하거나 아래 Pix 코드를 복사하세요. 확인하기 전에 수취인과 금액을 확인하세요."],"pixHelpFree":["Defina o valor no aplicativo do seu banco. Confira o destinatário e o valor antes de confirmar.","Enter the amount in your Pix-compatible banking app. Verify the recipient and amount before confirming.","Introduce el importe en tu app bancaria compatible con Pix. Verifica el destinatario y el importe antes de confirmar.","Pix를 지원하는 은행 앱에서 금액을 입력하세요. 확인하기 전에 수취인과 금액을 확인하세요."],"pixCopy":["Copiar código Pix","Copy Pix code","Copiar código Pix","Pix 코드 복사"],"pixField":["Código Pix Copia e Cola","Pix copy-and-paste code","Código Pix para copiar y pegar","Pix 복사 및 붙여넣기 코드"],"pixNote":["Apoio voluntário · Sem vantagens pagas. O pagamento é concluído no seu banco; este site não confirma recebimentos.","Voluntary support · No paid advantages. Payment is completed in your bank; this website does not confirm receipt.","Apoyo voluntario · Sin ventajas de pago. El pago se completa en tu banco; este sitio no confirma la recepción.","자발적 후원 · 유료 혜택 없음. 결제는 은행 앱에서 완료되며, 이 웹사이트는 입금을 확인하지 않습니다."],"pixNoScript":["O QR e o código acima correspondem a R$ 5,00. Ative JavaScript para escolher outros valores.","The QR and code above are for R$ 5,00. Enable JavaScript to choose other amounts.","El QR y el código de arriba corresponden a R$ 5,00. Activa JavaScript para elegir otros importes.","위 QR과 코드는 R$ 5,00에 해당합니다. 다른 금액을 선택하려면 JavaScript를 활성화하세요."],"pixCopied":["Copiado!","Copied!","¡Copiado!","복사 완료!"],"pixSuccess":["Código copiado! Abra o Pix Copia e Cola no seu banco.","Code copied! Open Pix copy-and-paste in your banking app.","¡Código copiado! Abre Pix Copia e Cola en tu app bancaria.","코드를 복사했습니다! 은행 앱에서 Pix 복사 및 붙여넣기를 이용하세요."],"pixManual":["Código selecionado. Copie manualmente e cole no seu banco.","Code selected. Copy it manually and paste it into your banking app.","Código seleccionado. Cópialo manualmente y pégalo en tu app bancaria.","코드가 선택되었습니다. 직접 복사하여 은행 앱에 붙여넣으세요."],"pixQR":["QR Code Pix","Pix QR code","Código QR Pix","Pix QR 코드"],"galleryLabel":["Galeria de imagens UNBOUND","UNBOUND image gallery","Galería de imágenes UNBOUND","UNBOUND 이미지 갤러리"],"close":["Fechar galeria","Close gallery","Cerrar galería","갤러리 닫기"],"prev":["Slide anterior","Previous slide","Diapositiva anterior","이전 슬라이드"],"next":["Próximo slide","Next slide","Diapositiva siguiente","다음 슬라이드"],"original":["Abrir imagem","Open image","Abrir imagen","이미지 열기"],"damTitle":["Represa Alder","Alder Dam","Presa Alder","Alder 댐"],"damDesc":["A água desce pela barragem entre encostas, criando uma paisagem diferente da cidade.","Water cascades down the dam between hillsides, revealing a landscape distinct from the city.","El agua desciende por la presa entre laderas, creando un paisaje diferente al de la ciudad.","언덕 사이의 댐에서 물이 흘러내리며 도시와는 다른 풍경을 보여줍니다."],"portTitle":["Ironport","Ironport","Ironport","Ironport"],"portDesc":["Guindastes, contêineres e estruturas industriais compõem a área portuária da ilha.","Cranes, containers and industrial structures define the island's port area.","Grúas, contenedores y estructuras industriales forman la zona portuaria de la isla.","크레인, 컨테이너, 산업 시설이 섬의 항구를 이루고 있습니다."],"flightTitle":["Em pleno voo","In flight","En pleno vuelo","비행 중"],"flightDesc":["Uma perspectiva aérea das estradas, áreas urbanas e paisagens da ilha.","An aerial perspective of the island's roads, urban areas and landscapes.","Una perspectiva aérea de las carreteras, zonas urbanas y paisajes de la isla.","하늘에서 바라본 섬의 도로, 도시 지역과 풍경입니다."],"heliTitle":["Sobre Lumen","Above Lumen","Sobre Lumen","Lumen 상공"],"heliDesc":["Um helicóptero sobre os edifícios da cidade, com uma vista panorâmica de Lumen.","A helicopter above the city's buildings, with a panoramic view of Lumen.","Un helicóptero sobre los edificios de la ciudad, con una vista panorámica de Lumen.","도시의 건물 위를 비행하는 헬리콥터와 Lumen의 파노라마 전경입니다."],"freightTitle":["Transporte de cargas","Freight transport","Transporte de mercancías","화물 운송"],"freightDesc":["Um caminhão percorre as vias da ilha, entre áreas industriais e urbanas.","A truck travels along the island's roads between industrial and urban areas.","Un camión recorre las vías de la isla entre zonas industriales y urbanas.","트럭이 산업 지역과 도시 지역 사이의 섬 도로를 달립니다."],"carTitle":["Nas ruas","On the streets","En las calles","도시의 거리"],"carDesc":["Um carro esportivo em meio às ruas e construções coloridas do mundo low-poly.","A sports car among the streets and colorful buildings of the low-poly world.","Un coche deportivo entre calles y edificios coloridos del mundo low-poly.","로우 폴리 세계의 거리와 다채로운 건물 사이에 있는 스포츠카입니다."],"departTitle":["Sol — Embarque","Sol — Departures","Sol — Salidas","Sol — 출발층"],"departDesc":["A entrada do terminal civil, vista a partir da via de acesso ao aeroporto.","The civilian terminal entrance, seen from the airport access road.","La entrada de la terminal civil, vista desde la vía de acceso al aeropuerto.","공항 진입 도로에서 바라본 민간 터미널 입구입니다."],"martTitle":["Sun Mart","Sun Mart","Sun Mart","Sun Mart"],"martDesc":["Uma loja de conveniência entre as construções e ruas da cidade.","A convenience store among the city's buildings and streets.","Una tienda de conveniencia entre los edificios y calles de la ciudad.","도시의 건물과 거리 사이에 위치한 편의점입니다."],"paymentInternational":["INTERNACIONAL","INTERNATIONAL","INTERNACIONAL","해외 후원"],"paymentBrazil":["BRASIL · BRL","BRAZIL · BRL","BRASIL · BRL","브라질 · BRL"],"paypalComing":["Em breve","Coming soon","Próximamente","준비 중"],"paypalDesc":["Ainda não aceitamos contribuições internacionais. Pedimos desculpas e agradecemos pela compreensão.","International contributions are not yet available. We apologize and thank you for your understanding.","Aún no aceptamos contribuciones internacionales. Pedimos disculpas y agradecemos tu comprensión.","아직 해외 후원을 받을 수 없습니다. 양해 부탁드리며 이해해 주셔서 감사합니다."],"pixCurrency":["Pagamentos em reais brasileiros (BRL). É necessário um aplicativo bancário compatível com Pix.","Payments in Brazilian reais (BRL). A Pix-compatible banking app is required.","Pagos en reales brasileños (BRL). Se requiere una aplicación bancaria compatible con Pix.","브라질 헤알(BRL)로 결제됩니다. Pix를 지원하는 은행 앱이 필요합니다."],"damAlt":["A água desce pela barragem entre encostas, criando uma paisagem diferente da cidade.","Water cascades down the dam between hillsides, revealing a landscape distinct from the city.","El agua desciende por la presa entre laderas, creando un paisaje diferente al de la ciudad.","언덕 사이의 댐에서 물이 흘러내리며 도시와는 다른 풍경을 보여줍니다."],"portAlt":["Guindastes, contêineres e estruturas industriais compõem a área portuária da ilha.","Cranes, containers and industrial structures define the island's port area.","Grúas, contenedores y estructuras industriales forman la zona portuaria de la isla.","크레인, 컨테이너, 산업 시설이 섬의 항구를 이루고 있습니다."],"flightAlt":["Uma perspectiva aérea das estradas, áreas urbanas e paisagens da ilha.","An aerial perspective of the island's roads, urban areas and landscapes.","Una perspectiva aérea de las carreteras, zonas urbanas y paisajes de la isla.","하늘에서 바라본 섬의 도로, 도시 지역과 풍경입니다."],"heliAlt":["Um helicóptero sobre os edifícios da cidade, com uma vista panorâmica de Lumen.","A helicopter above the city's buildings, with a panoramic view of Lumen.","Un helicóptero sobre los edificios de la ciudad, con una vista panorámica de Lumen.","도시의 건물 위를 비행하는 헬리콥터와 Lumen의 파노라마 전경입니다."],"freightAlt":["Um caminhão percorre as vias da ilha, entre áreas industriais e urbanas.","A truck travels along the island's roads between industrial and urban areas.","Un camión recorre las vías de la isla entre zonas industriales y urbanas.","트럭이 산업 지역과 도시 지역 사이의 섬 도로를 달립니다."],"carAlt":["Um carro esportivo em meio às ruas e construções coloridas do mundo low-poly.","A sports car among the streets and colorful buildings of the low-poly world.","Un coche deportivo entre calles y edificios coloridos del mundo low-poly.","로우 폴리 세계의 거리와 다채로운 건물 사이에 있는 스포츠카입니다."],"departAlt":["A entrada do terminal civil, vista a partir da via de acesso ao aeroporto.","The civilian terminal entrance, seen from the airport access road.","La entrada de la terminal civil, vista desde la vía de acceso al aeropuerto.","공항 진입 도로에서 바라본 민간 터미널 입구입니다."],"martAlt":["Uma loja de conveniência entre as construções e ruas da cidade.","A convenience store among the city's buildings and streets.","Una tienda de conveniencia entre los edificios y calles de la ciudad.","도시의 건물과 거리 사이에 위치한 편의점입니다."],"tourPause":["Pausar","Pause","Pausar","일시정지"],"tourPlay":["Reproduzir","Play","Reproducir","재생"],"tourSlide":["Imagem","Image","Imagen","이미지"],"upcoming":["EM BREVE: ALPHA 4.0","UPCOMING: ALPHA 4.0","PRÓXIMAMENTE: ALPHA 4.0","출시 예정: 알파 4.0"],"a40MapSize":["Uma ilha completamente reinventada, com aproximadamente 42 km² de área terrestre.","A completely reimagined island with approximately 42 km² of land area.","Una isla completamente reinventada, con aproximadamente 42 km² de superficie terrestre.","완전히 새롭게 설계된 섬으로, 육지 면적은 약 42 km²입니다."],"a40h0":["15x MAIOR QUE A ALPHA 3.3","15x LARGER THAN ALPHA 3.3","15x MÁS GRANDE QUE ALPHA 3.3","알파 3.3보다 15배 더 넓게"],"a40d0":["Uma ilha completamente reinventada. Área prevista de 30–50 km².","A completely reimagined island. Target area: 30–50 km².","Una isla reinventada. Área prevista: 30–50 km².","완전히 새롭게 설계된 섬. 목표 면적: 30–50 km²."],"a40h1":["NATUREZA REINVENTADA","NATURE, REDEFINED","NATURALEZA REDISEÑADA","새롭게 정의된 자연"],"a40d1":["Montanhas, florestas, rios, vales e costas com topografia realista.","Realistic mountains, forests, rivers, valleys and coastlines.","Montañas, bosques, ríos, valles y costas realistas.","현실적인 산, 숲, 강, 계곡과 해안선."],"a40h2":["UM MUNDO VIVO","A LIVING WORLD","UN MUNDO VIVO","살아 숨 쉬는 세계"],"a40d2":["NPCs mais realistas, cidades renovadas e transporte público aprimorado.","More realistic NPCs, redesigned cities and improved public transport.","NPC más realistas, ciudades renovadas y transporte público mejorado.","더 현실적인 NPC, 새롭게 설계된 도시와 개선된 대중교통."],"a40h3":["FEITO PARA A VELOCIDADE","BUILT FOR SPEED","HECHO PARA LA VELOCIDAD","속도를 위해 설계되다"],"a40d3":["Rodovias, autódromos e aviação. Velocidades à altura de um mundo maior.","Highways, racetracks and aviation. Speeds to match a bigger world.","Autopistas, circuitos y aviación. Velocidades a la altura de un mundo más grande.","고속도로, 레이싱 서킷과 항공 시스템. 더 넓은 세계에 어울리는 속도."],"a40h4":["TERRITÓRIO MILITAR","MILITARY TERRITORY","TERRITORIO MILITAR","군사 구역"],"a40d4":["Uma nova base militar para descobrir.","An entirely new military base to discover.","Una nueva base militar por descubrir.","새로운 군사 기지를 탐험하세요."],"a40h5":["POLÍCIA MAIS INTELIGENTE","SMARTER POLICE","POLICÍA MÁS INTELIGENTE","더 지능적인 경찰"],"a40d5":["Perseguições, buscas e comportamento policial aprimorados.","Improved pursuits, search mechanics and police behavior.","Persecuciones, búsquedas y comportamiento policial mejorados.","개선된 추격, 수색 시스템과 경찰 행동."],"a40h6":["E TUDO ISSO…","AND ALL THAT…","Y TODO ESO…","그리고 이 모든 것을…"],"a40d6":["Pensado para celulares, com foco em desempenho e estabilidade.","Mobile-friendly, with a focus on performance and stability.","Adaptado a móviles, con énfasis en el rendimiento y la estabilidad.","모바일 환경에 맞춰 성능과 안정성을 고려한 설계."],"a40note":["Recursos em desenvolvimento; sujeitos a alterações.","Features in development; subject to change.","Funciones en desarrollo; sujetas a cambios.","개발 중인 기능으로 변경될 수 있습니다."]};
+const languageRows={
+"pageTitle":["UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios","UNBOUND — n4sjx Studios"],
+"navDownload":["Download","Download","Descargar","다운로드"],
+"navSupport":["Apoie","Support","Apoyar","후원"],
+"navTour":["Alpha 4.0","Alpha 4.0","Alpha 4.0","알파 4.0"],
+"language":["Idioma","Language","Idioma","언어"],
+"navLabel":["Menu principal","Main navigation","Menú principal","주 메뉴"],
+"homeLabel":["UNBOUND — início","UNBOUND — home","UNBOUND — inicio","UNBOUND — 홈"],
+"tagline":["Dirija, voe e explore a ilha.","Drive, fly and explore the island.","Conduce, vuela y explora la isla.","달리고, 날고, 섬을 탐험하세요."],
+"intro":["Um jogo de mundo aberto para Android. Pegue um carro em Lumen, atravesse a ponte ou decole do Aeroporto Sol. É grátis e funciona sem internet.","An open-world game for Android. Grab a car in Lumen, cross the bridge or take off from Sol Airport. It's free and works offline.","Un juego de mundo abierto para Android. Toma un auto en Lumen, cruza el puente o despega del Aeropuerto Sol. Es gratis y funciona sin internet.","Android용 오픈 월드 게임입니다. Lumen에서 차를 타고 다리를 건너거나 Sol 공항에서 이륙해 보세요. 무료이며 인터넷 없이도 즐길 수 있습니다."],
+"downloadGame":["Baixar o jogo","Download the game","Descargar el juego","게임 다운로드"],
+"supportProject":["Apoie o projeto","Support the project","Apoya el proyecto","프로젝트 후원"],
+"airportTitle":["Aeroporto Sol","Sol Airport","Aeropuerto Sol","Sol 공항"],
+"airportAlt":["Aeronaves no Aeroporto Sol ao pôr do sol","Aircraft at Sol Airport at sunset","Aeronaves en el Aeropuerto Sol al atardecer","해 질 무렵 Sol 공항의 항공기"],
+"downloadPending":["As versões disponíveis ficam em uma pasta do Google Drive. O jogo é só para Android.","Available builds are kept in a Google Drive folder. The game is Android only.","Las versiones disponibles están en una carpeta de Google Drive. El juego es solo para Android.","이용 가능한 버전은 Google Drive 폴더에 있습니다. Android 전용 게임입니다."],
+"devlogs":["Ver os devlogs no TikTok","Watch the devlogs on TikTok","Ver los devlogs en TikTok","TikTok에서 개발 일지 보기"],
+"supportTitle":["Ajude a fazer o UNBOUND","Help make UNBOUND","Ayuda a hacer UNBOUND","UNBOUND 제작을 도와주세요"],
+"supportIntro":["O UNBOUND é grátis e não vende vantagens. Se você curte o jogo, um Pix de qualquer valor ajuda no desenvolvimento.","UNBOUND is free and doesn't sell advantages. If you enjoy the game, a Pix of any amount helps with development.","UNBOUND es gratis y no vende ventajas. Si te gusta el juego, un Pix de cualquier importe ayuda al desarrollo.","UNBOUND는 무료이며 유료 혜택을 팔지 않습니다. 게임이 마음에 드신다면 금액에 상관없이 Pix 후원이 개발에 도움이 됩니다."],
+"pixTitle":["Contribuição via Pix","Support via Pix","Contribución mediante Pix","Pix 후원"],
+"pixChoose":["Escolha quanto deseja contribuir.","Choose how much you would like to contribute.","Elige cuánto deseas aportar.","후원할 금액을 선택하세요."],
+"pixGroup":["Valor da contribuição","Contribution amount","Importe de la contribución","후원 금액"],
+"pixOther":["Outro","Other","Otro","기타"],
+"pixFree":["Valor livre","Any amount","Importe libre","자유 금액"],
+"pixHelp":["Escaneie com o app do seu banco ou copie o código Pix abaixo. Confira o destinatário e o valor antes de confirmar.","Scan with a Pix-compatible banking app or copy the Pix code below. Verify the recipient and amount before confirming.","Escanea con una app bancaria compatible con Pix o copia el código de abajo. Verifica el destinatario y el importe antes de confirmar.","Pix를 지원하는 은행 앱에서 스캔하거나 아래 Pix 코드를 복사하세요. 확인하기 전에 수취인과 금액을 확인하세요."],
+"pixHelpFree":["Defina o valor no aplicativo do seu banco. Confira o destinatário e o valor antes de confirmar.","Enter the amount in your Pix-compatible banking app. Verify the recipient and amount before confirming.","Introduce el importe en tu app bancaria compatible con Pix. Verifica el destinatario y el importe antes de confirmar.","Pix를 지원하는 은행 앱에서 금액을 입력하세요. 확인하기 전에 수취인과 금액을 확인하세요."],
+"pixCopy":["Copiar código Pix","Copy Pix code","Copiar código Pix","Pix 코드 복사"],
+"pixField":["Código Pix Copia e Cola","Pix copy-and-paste code","Código Pix para copiar y pegar","Pix 복사 및 붙여넣기 코드"],
+"pixNote":["O pagamento é concluído no seu banco. Este site não confirma recebimentos.","Payment is completed in your bank. This website does not confirm receipt.","El pago se completa en tu banco. Este sitio no confirma la recepción.","결제는 은행 앱에서 완료되며, 이 웹사이트는 입금을 확인하지 않습니다."],
+"pixNoScript":["O QR e o código acima correspondem a R$ 5,00. Ative JavaScript para escolher outros valores.","The QR and code above are for R$ 5,00. Enable JavaScript to choose other amounts.","El QR y el código de arriba corresponden a R$ 5,00. Activa JavaScript para elegir otros importes.","위 QR과 코드는 R$ 5,00에 해당합니다. 다른 금액을 선택하려면 JavaScript를 활성화하세요."],
+"pixCopied":["Copiado!","Copied!","¡Copiado!","복사 완료!"],
+"pixSuccess":["Código copiado! Abra o Pix Copia e Cola no seu banco.","Code copied! Open Pix copy-and-paste in your banking app.","¡Código copiado! Abre Pix Copia e Cola en tu app bancaria.","코드를 복사했습니다! 은행 앱에서 Pix 복사 및 붙여넣기를 이용하세요."],
+"pixManual":["Código selecionado. Copie manualmente e cole no seu banco.","Code selected. Copy it manually and paste it into your banking app.","Código seleccionado. Cópialo manualmente y pégalo en tu app bancaria.","코드가 선택되었습니다. 직접 복사하여 은행 앱에 붙여넣으세요."],
+"pixQR":["QR Code Pix","Pix QR code","Código QR Pix","Pix QR 코드"],
+"damTitle":["Represa Alder","Alder Dam","Presa Alder","Alder 댐"],
+"portTitle":["Ironport","Ironport","Ironport","Ironport"],
+"flightTitle":["Voando sobre a ilha","Flying over the island","Volando sobre la isla","섬 위를 비행하는 중"],
+"carTitle":["Nas ruas de Lumen","On the streets of Lumen","En las calles de Lumen","Lumen의 거리"],
+"pixCurrency":["Pagamentos em reais brasileiros (BRL). É necessário um aplicativo bancário compatível com Pix.","Payments in Brazilian reais (BRL). A Pix-compatible banking app is required.","Pagos en reales brasileños (BRL). Se requiere una aplicación bancaria compatible con Pix.","브라질 헤알(BRL)로 결제됩니다. Pix를 지원하는 은행 앱이 필요합니다."],
+"damAlt":["A água desce pela barragem entre encostas, criando uma paisagem diferente da cidade.","Water cascades down the dam between hillsides, revealing a landscape distinct from the city.","El agua desciende por la presa entre laderas, creando un paisaje diferente al de la ciudad.","언덕 사이의 댐에서 물이 흘러내리며 도시와는 다른 풍경을 보여줍니다."],
+"portAlt":["Guindastes, contêineres e estruturas industriais compõem a área portuária da ilha.","Cranes, containers and industrial structures define the island's port area.","Grúas, contenedores y estructuras industriales forman la zona portuaria de la isla.","크레인, 컨테이너, 산업 시설이 섬의 항구를 이루고 있습니다."],
+"flightAlt":["Uma perspectiva aérea das estradas, áreas urbanas e paisagens da ilha.","An aerial perspective of the island's roads, urban areas and landscapes.","Una perspectiva aérea de las carreteras, zonas urbanas y paisajes de la isla.","하늘에서 바라본 섬의 도로, 도시 지역과 풍경입니다."],
+"carAlt":["Um carro esportivo em meio às ruas e construções coloridas do mundo low-poly.","A sports car among the streets and colorful buildings of the low-poly world.","Un coche deportivo entre calles y edificios coloridos del mundo low-poly.","로우 폴리 세계의 거리와 다채로운 건물 사이에 있는 스포츠카입니다."],
+"upcoming":["Alpha 4.0: uma ilha 15 vezes maior","Alpha 4.0: an island 15 times larger","Alpha 4.0: una isla 15 veces más grande","알파 4.0: 15배 더 넓어진 섬"],
+"a40MapSize":["A ilha nova tem cerca de 42 km² de terra. A da Alpha 3.3 cabe nela umas 15 vezes. Ainda está em desenvolvimento.","The new island has about 42 km² of land. You could fit the Alpha 3.3 island in it around 15 times. It's still in development.","La isla nueva tiene unos 42 km² de tierra. La de la Alpha 3.3 cabe en ella unas 15 veces. Todavía está en desarrollo.","새로운 섬의 육지 면적은 약 42 km²로, 알파 3.3의 섬이 15개쯤 들어가는 크기입니다. 아직 개발 중입니다."],
+"metaDesc":["UNBOUND é um jogo de mundo aberto para Android. Dirija, voe e explore a ilha. Grátis e sem internet.","UNBOUND is an open-world game for Android. Drive, fly and explore the island. Free, and it works offline.","UNBOUND es un juego de mundo abierto para Android. Conduce, vuela y explora la isla. Gratis y sin conexión.","UNBOUND는 Android용 오픈 월드 게임입니다. 운전하고, 비행하고, 섬을 탐험하세요. 무료이며 오프라인으로 즐길 수 있습니다."],
+"navGame":["O jogo","The game","El juego","게임"],
+"downloadDrive":["Baixar no Google Drive","Download from Google Drive","Descargar de Google Drive","Google Drive에서 다운로드"],
+"shotsTitle":["Lugares da ilha","Around the island","Lugares de la isla","섬 둘러보기"],
+"shotsNote":["Capturas da Alpha 3.2","Screenshots from Alpha 3.2","Capturas de la Alpha 3.2","알파 3.2 게임 화면"],
+"scaleLabel":["Comparação de área em escala: a ilha da Alpha 4.0 é 15 vezes maior que a da Alpha 3.3","Area comparison to scale: the Alpha 4.0 island is 15 times larger than the Alpha 3.3 island","Comparación de área a escala: la isla de la Alpha 4.0 es 15 veces más grande que la de la Alpha 3.3","실제 비율 면적 비교: 알파 4.0의 섬은 알파 3.3의 섬보다 15배 넓습니다"],
+"alpha33":["Alpha 3.3","Alpha 3.3","Alpha 3.3","알파 3.3"],
+"abroad":["Fora do Brasil: ainda não dá para contribuir. O PayPal deve chegar em breve.","Outside Brazil: there's no way to contribute yet. PayPal is coming soon.","Fuera de Brasil: todavía no es posible contribuir. PayPal llegará pronto.","브라질 외 지역에서는 아직 후원할 수 없습니다. PayPal은 곧 지원될 예정입니다."]
+};
 const languageOrder=['pt-BR','en','es','ko-KR'];
-let siteLanguage='pt-BR';
-try{const saved=localStorage.getItem('unbound-site-language');if(languageOrder.includes(saved))siteLanguage=saved;}catch(e){}
+function detectLanguage(){
+ try{const saved=localStorage.getItem('unbound-site-language');if(languageOrder.includes(saved))return saved;}catch(e){}
+ for(const tag of navigator.languages||[navigator.language||'']){
+  const match=languageOrder.find(l=>l.slice(0,2)===tag.slice(0,2).toLowerCase());
+  if(match)return match;
+ }
+ return 'en';
+}
+let siteLanguage=detectLanguage();
 function t(key){const row=languageRows[key];return row?row[languageOrder.indexOf(siteLanguage)]||row[0]:key;}
 function applyLanguage(){
  document.documentElement.lang=siteLanguage;
  document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n));
  document.querySelectorAll('[data-i18n-aria]').forEach(el=>el.setAttribute('aria-label',t(el.dataset.i18nAria)));
  document.querySelectorAll('[data-i18n-alt]').forEach(el=>el.setAttribute('alt',t(el.dataset.i18nAlt)));
- document.querySelectorAll('[data-tour-key]').forEach(el=>el.setAttribute('aria-label',t('enlarge')+': '+t(el.dataset.tourKey+'Title')));
+ document.querySelector('meta[name=description]').content=t('metaDesc');
  document.getElementById('site-language').value=siteLanguage;
 }
 </script>
@@ -295,11 +267,6 @@ buttons.forEach((b,i)=>b.addEventListener('click',()=>selectPix(i)));
 copy.addEventListener('click',async()=>{const payload=field.value;try{if(!navigator.clipboard||!window.isSecureContext)throw Error('clipboard');await navigator.clipboard.writeText(payload);if(field.value===payload){feedback.textContent=t('pixSuccess');copy.textContent=t('pixCopied');}}catch(e){if(field.value!==payload)return;field.focus();field.select();field.setSelectionRange(0,field.value.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}feedback.textContent=ok?t('pixSuccess'):t('pixManual');copy.textContent=ok?t('pixCopied'):t('pixCopy');}});
 selectPix(1);
 </script>
-<script>
-(function(){const logo=document.getElementById('official-logo');function ready(){if(logo.naturalWidth){logo.hidden=false;document.getElementById('hero-brand').classList.add('logo-ready');}}logo.addEventListener('load',ready);if(logo.complete)ready();
-})();
-</script>
-
 <script>
 (function(){
  const selector=document.getElementById('site-language');
